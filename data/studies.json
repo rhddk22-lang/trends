@@ -1,6 +1,314 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "title": "Multicultural Education Needs According to Multicultural Experiences Among Speech-Language Pathologists and Language Development Supporters",
+      "venue": "Journal of speech-language &amp; hearing disorders",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Mi-Yeong Kwak"
+      ],
+      "doi": "10.15724/jslhd.2026.35.4.145",
+      "url": "https://doi.org/10.15724/jslhd.2026.35.4.145",
+      "query": "현대시 교육",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-11-30",
+      "group": "국문",
+      "title_ko": "언어치료사와 언어발달 지원자들 사이의 다문화 경험에 따른 다문화 교육 니즈",
+      "title_ko_source": "기계번역"
+    },
+    {
+      "title": "The Reception of Robert McKee’s Theory in Korean Scholarship and Film Narrative Literacy Education",
+      "venue": "Korean Association for Literacy",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Samryeok Kim"
+      ],
+      "doi": "10.37736/kjlr.2026.10.17.5.13",
+      "url": "https://doi.org/10.37736/kjlr.2026.10.17.5.13",
+      "query": "현대시 교육",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-11-30",
+      "group": "국문",
+      "title_ko": "로버트 맥키 이론의 국내 수용과 영화 서사 리터러시 교육",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "Postdigital Entanglements in an Educational Program for Mothers with Immigrant Backgrounds: A Diffractive Analysis of the Relational Constitution of the Digital, Education, and Mothers",
+      "venue": "Korean Association for Qualitative Inquiry",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Daeun Jung",
+        "Changsoo Hur",
+        "Gweonhyeok Ko"
+      ],
+      "doi": "10.30940/jqi.2026.12.5.63",
+      "url": "https://doi.org/10.30940/jqi.2026.12.5.63",
+      "query": "현대시 교육",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-11-30",
+      "group": "국문",
+      "title_ko": "이주배경 어머니 교육 프로그램의 포스트디지털 얽힘: 디지털, 교육, 어머니의 관계적 구성에 대한 회절적 분석",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "Climate Literacy and Literature Education",
+      "venue": "",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Myung Jin Song"
+      ],
+      "doi": "10.37736/kjlr.2026.10.17.5.14",
+      "url": "https://doi.org/10.37736/kjlr.2026.10.17.5.14",
+      "query": "문학교육",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-11-30",
+      "group": "국문",
+      "title_ko": "기후 리터러시와 문학교육",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "A Practical Response of the Missional Church in an Era of Demographic Cliff: Building Social Capital through the Formation of Multicultural Awareness",
+      "venue": "Theology of Mission",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Sungjin Chang",
+        "Taekwang Kim"
+      ],
+      "doi": "10.14493/ksoms.2026.4.347",
+      "url": "https://doi.org/10.14493/ksoms.2026.4.347",
+      "query": "다문화 문학교육",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-11-30",
+      "group": "국문",
+      "title_ko": "인구 절벽 시대에 선교적 교회가 내리는 실질적인 대응: 다문화 인식 형성을 통한 사회적 자본 구축",
+      "title_ko_source": "기계번역"
+    },
+    {
+      "title": "Research Trends and Significance of Studies on Multiculturalism and Migrants in Sports Science",
+      "venue": "Journal of Sport for All",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Wangsung Myung",
+        "Jaeyoon Bae"
+      ],
+      "doi": "10.51979/kssls.2026.10.106.251",
+      "url": "https://doi.org/10.51979/kssls.2026.10.106.251",
+      "query": "다문화 문학교육",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-11-30",
+      "group": "국문",
+      "title_ko": "스포츠 과학 분야에서 다문화주의 및 이주민에 대한 연구 동향 및 중요성",
+      "title_ko_source": "기계번역"
+    },
+    {
+      "title": "Construction and Application of Chinese Poetry and Music Aesthetic Education Course in Higher Vocational Colleges",
+      "venue": "Arts Studies and Criticism",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Pan Yin"
+      ],
+      "doi": "10.32629/asc.v7i5.5633",
+      "url": "https://en.front-sci.com/index.php/asc/article/view/5633",
+      "query": "poetry education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-11-30",
+      "group": "영문",
+      "title_ko": "고등 직업전문대학의 중국 시가(詩歌)와 음악 미학 교육 과정의 구축 및 적용",
+      "title_ko_source": "기계번역"
+    },
+    {
+      "title": "Syntactic Processing Across Line Breaks: An Exploratory Study of Enjambed Poetry Reading in Pre-Service EFL Teacher Education",
+      "venue": "Language Teaching and Educational Research",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Figun Dinçer"
+      ],
+      "doi": "10.35207/later.1976967",
+      "url": "https://doi.org/10.35207/later.1976967",
+      "query": "poetry education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-11-30",
+      "group": "영문",
+      "title_ko": "줄 바꿈을 가로지르는 구문 처리: 예비 EFL 교사 교육에서 구절 넘김이 있는 시 읽기에 대한 탐색적 연구",
+      "title_ko_source": "기계번역"
+    },
+    {
+      "title": "DEVELOPING STUDENTS' LINGUOCULTURAL COMPETENCE THROUGH THE COMPARATIVE STUDY OF ARTISTIC PARALLELS BETWEEN CLASSICAL EASTERN POETRY AND ENGLISH RENAISSANCE POETRY",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Eshniyazova Maysara"
+      ],
+      "doi": "10.5281/zenodo.24504152",
+      "url": "https://doi.org/10.5281/zenodo.24504152",
+      "query": "poetry pedagogy",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-11-30",
+      "group": "영문",
+      "title_ko": "고전 동양 시와 르네상스 시대 영어 시 사이의 예술적 유사성을 비교 연구함으로써 학생들의 언어문화적 역량 개발",
+      "title_ko_source": "기계번역"
+    },
+    {
+      "title": "Foreign-language and intercultural competence in physical education teacher education: a comparative analysis of two universities in Kyrgyzstan",
+      "venue": "SN Social Sciences",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Chi Li",
+        "Jing Zeng",
+        "Aitolkun Alymbekova",
+        "Di Li"
+      ],
+      "doi": "10.1007/s43545-026-01968-7",
+      "url": "https://doi.org/10.1007/s43545-026-01968-7",
+      "query": "intercultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-11-30",
+      "group": "영문",
+      "title_ko": "체육 교사 교육에서의 외국어 및 문화 간 역량: 키르기스스탄의 두 대학교에 대한 비교 분석",
+      "title_ko_source": "기계번역"
+    },
+    {
+      "title": "Education Without Borders: Intercultural Pedagogy and Global Leadership in Complex International Project Management",
+      "venue": "",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Anthony Olomolaiye",
+        "Karim Ahmed",
+        "David Luigi Fuschi",
+        "Jessica Chagnard"
+      ],
+      "doi": "10.56889/uvkx2874",
+      "url": "https://doi.org/10.56889/uvkx2874",
+      "query": "intercultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-11-30",
+      "group": "영문",
+      "title_ko": "경계를 넘는 교육: 복합적인 국제 프로젝트 관리를 위한 문화 간 교육학 및 글로벌 리더십",
+      "title_ko_source": "기계번역"
+    },
+    {
+      "title": "A Preliminary Study of Checklists for Selecting and Using Digital Content in Korean Cultural Education －An Intercultural Literacy Perspective",
+      "venue": "",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Kyung Hee Lee"
+      ],
+      "doi": "10.37736/kjlr.2026.10.17.5.17",
+      "url": "https://doi.org/10.37736/kjlr.2026.10.17.5.17",
+      "query": "intercultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-11-30",
+      "group": "영문",
+      "title_ko": "한국 문화 교육에서 디지털 콘텐츠를 선정하고 활용하기 위한 체크리스트에 대한 예비 연구 －문화 간 문해력 관점",
+      "title_ko_source": "기계번역"
+    },
+    {
+      "title": "Artificial intelligence in multicultural and global education: a PRISMA-based systematic literature review",
+      "venue": "Multicultural Learning and Teaching",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Daniel A. Agbaji"
+      ],
+      "doi": "10.1515/mlt-2026-0013",
+      "url": "https://doi.org/10.1515/mlt-2026-0013",
+      "query": "multicultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-11-30",
+      "group": "영문"
+    },
+    {
+      "title": "Multicultural Education and Student Tolerance in Indonesia",
+      "venue": "Indonesian Journal of Contemporary Multidisciplinary Research",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Darmin Tuwu"
+      ],
+      "doi": "10.55927/modern.v5i5.78",
+      "url": "https://doi.org/10.55927/modern.v5i5.78",
+      "query": "multicultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-11-30",
+      "group": "영문"
+    },
+    {
+      "title": "A Blended Curriculum Prototype for Drama-Based Multicultural Teacher Education",
+      "venue": "International Journal of Mobile and Blended Learning",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Yang He"
+      ],
+      "doi": "10.4018/ijmbl.428679",
+      "url": "https://doi.org/10.4018/ijmbl.428679",
+      "query": "multicultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-11-30",
+      "group": "영문"
+    },
+    {
+      "title": "USE OF MULTIMODAL RESOURCES FOR DEVELOPING STUDENTS’ INTERCULTURAL COMPETENCE",
+      "venue": "Věda a perspektivy",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Наталя Ющук",
+        "Yuliia Matiiv"
+      ],
+      "doi": "10.52058/2695-1592-2026-10(65)-106-116",
+      "url": "https://doi.org/10.52058/2695-1592-2026-10(65)-106-116",
+      "query": "intercultural competence literature teaching",
+      "lang": "",
+      "source": "OpenAlex",
+      "added": "2026-11-30",
+      "group": "영문"
+    },
+    {
+      "title": "AI-assisted Intercultural Communicative Competence Cultivation in College English Language Education in China: A Systematic Review",
+      "venue": "The English Teacher",
+      "year": "2026",
+      "month": "08",
+      "authors": [
+        "Yang Haoqi",
+        "Noor Alhusna Madzlan"
+      ],
+      "doi": "10.52696/rxxq2634",
+      "url": "https://doi.org/10.52696/rxxq2634",
+      "query": "intercultural competence literature teaching",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-11-30",
+      "group": "영문"
+    },
     {
       "title": "Reflections and Challenges in Thirty Years of Korean Literary Education Research - A Qualitative Coding-Based Trend and Network Analysis of KLER, Issues 1-89 -",
       "venue": "Korean Literature Education Research",
