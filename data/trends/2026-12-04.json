@@ -1,18 +1,40 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-03T21:14:38+00:00",
-  "articles": 143,
+  "generated_at": "2026-12-04T10:51:16+00:00",
+  "articles": 158,
   "clusters": [
+    {
+      "title": "경기도의회 국민의힘 “北 기념일 학습자료 논란… 통일교육 실태 철저히 조사해야”",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TbURZaEJEaDZQR0ZsaUZVdnppRGlhaG1mOURSRDFtOGhjdFlRSkZMTlhvakdfM0hKTU1zVkJITldXMzNBb2d5RGJXRm9QZmRXSEx4VVdTNURRVHNnZ3h3bzN0bllFN1MxeTVZ?oc=5",
+      "lead_source": "서울뉴스통신",
+      "count": 4,
+      "sources": [
+        "서울뉴스통신",
+        "전국매일신문",
+        "데일리엔뉴스",
+        "내외뉴스통신"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "통일교육"
+      ],
+      "tags": [
+        "경기도의회",
+        "통일교육",
+        "국민의힘",
+        "기념일"
+      ]
+    },
     {
       "title": "옥승철 파주시의원, “북한이탈주민 2세 사회적응 및 창업 등 실질적 자립 지원 확대해야 ”",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nbjZLbE9paVE0Z0F4NnZjYXBSNDlER1h0RHp3MGF6NVdqN0llaFdsYWNiZGJRQmg2VmtiT2pYcDZXbE0wTGV3MWFRZ3FkOURUMlppd01DTEI0UUZa?oc=5",
       "lead_source": "누리일보",
-      "count": 6,
+      "count": 4,
       "sources": [
-        "www.pajuminbo.com",
         "누리일보",
         "내외뉴스통신",
-        "일간경기",
         "이뉴스투데이"
       ],
       "locales": [
@@ -23,48 +45,67 @@
         "통일교육"
       ],
       "tags": [
+        "옥승철",
+        "파주시의원",
         "북한이탈주민",
-        "2세",
-        "지원",
-        "옥승철"
+        "2세"
       ]
     },
     {
-      "title": "경기도의회 국민의힘, 초등학교 통일교육 실태조사 촉구",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13SUVKY0FyVy00Tlc1YnB5SEdqZzlBd0Ntekh1ZGpQRW95a2RSV1Zqc2VMU2VHdzhJcFhZb1lvRGF1WkR1Wi05RzY2eWgxYmkxbGJBUTRVN3J6MDdtdjUxOTFlVVd1blh5Rnl0bTNR?oc=5",
-      "lead_source": "전국매일신문",
-      "count": 5,
+      "title": "김해 이주배경 학생 14명, 8개월 예비교육과정 수료",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WYzJreFFFY0IzcjJ2UlppSUd4VnFxUmxDTUhSWDNtYWdqS2NfRV9uVnNfR1Z4RFlXVWwxSzdtTFoyLU80ZkN0SWtSMjlsZ3dPR0xiSXloejBHTllpeE1aRXViNTM?oc=5",
+      "lead_source": "중도일보",
+      "count": 3,
       "sources": [
         "전국매일신문",
-        "데일리엔뉴스",
-        "이뉴스투데이",
-        "한스경제",
-        "디스커버리뉴스(DISCOVERYNEWS)"
+        "포인트경남",
+        "중도일보"
       ],
       "locales": [
         "국내"
       ],
       "keywords": [
-        "통일교육"
+        "다문화 학생 교육"
       ],
       "tags": [
-        "경기도의회",
-        "초등학교",
-        "통일교육",
-        "촉구"
+        "김해",
+        "이주배경",
+        "학생",
+        "14명"
       ]
     },
     {
-      "title": "상명대 한국언어문화전공, 한·베 청년 국제학술대회서 우수논문상 수상",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LSW1kMXd1a2pRZ3BHcGw1QWtPUlVHc0lDREkyZFdQZ05Nc2FuNUVNRXB3RWZJVU1JbGZDek5oeUh6TDFVNkI1SHcyV3RZU29lSGxSU0U3MkhReV9PZkMzWjVJbXpNM0FlWVE?oc=5",
-      "lead_source": "동양뉴스",
-      "count": 5,
+      "title": "부산소마고, 유네스코 교육의 미래 한마당 ‘올해의 프로젝트상’ 수상",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kOGpQb2lUem52Y2FuQk9tZG5lRzQ2dEc2Z0syeFdZejZDSFA2cTNRT2NVTkcxSFROWmNMd2FGQ2xqRWkxdUhCcEs0VlptZE8tN0dzRA?oc=5",
+      "lead_source": "이투데이",
+      "count": 3,
+      "sources": [
+        "이투데이",
+        "부산경제",
+        "경남포스트"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화 학생 교육"
+      ],
+      "tags": [
+        "부산소마고",
+        "유네스코",
+        "교육의",
+        "미래"
+      ]
+    },
+    {
+      "title": "상명대 한국언어문화전공, 한·베 청년 국제학술대회 우수논문상",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11YllyeHNBcGxfdkR5a05PM3VkeUJ0VEkwM19MbUUzX01PNXJBMFp3R3dSUXdLUVhhVE5pdXNaMVROdThpWU9GWUJhMldrV2lOX05PZmJOZDlhclEtekdqbHFjSVhmTDIwSl85aTRB0gFuQVVfeXFMTXViWXJ4c0FwbF92RHlrTk8zdWR5QnRUSTAzX0xtRTNfTU81ckEwWndHd1JRd0tRWGFUTml1c1oxVE51OGlZT0ZZQmEyV2tXaU5fTk9mYk5kOWFyUS16R2pscWNJWGZMMjBKXzlpNEE?oc=5",
+      "lead_source": "중부매일",
+      "count": 3,
       "sources": [
         "중부매일",
         "충청매일",
-        "충청뉴스",
-        "로컬투데이",
-        "동양뉴스"
+        "충청뉴스"
       ],
       "locales": [
         "국내"
@@ -76,153 +117,16 @@
         "상명대",
         "청년",
         "우수논문상",
-        "국제학술대회서"
+        "한국언어문화전공"
       ]
     },
     {
-      "title": "서산교육지원청, ′다문화교육 담당 교원 역량 강화 배움자리′ 운영",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwdWtYWWlSaWVTX0thTFlxaGNnX2I3Y1lFVkxxWDNCeFpPQ0IyWjZDYmYyV1RGdlB0NWhKYTFDNWtGeWNZaUJNclcwYUtoN0o4eWpKbmEyeWh4c1NGSnfSAV5BVV95cUxQcHVrWFlpUmllU19LYUxZcWhjZ19iN2NZRVZMcVgzQnhaT0NCMlo2Q2JmMldURnZQdDVoSmExQzVrRnljWWlCTXJXMGFLaDdKOHlqSm5hMnloeHNTRkp3?oc=5",
-      "lead_source": "세계로컬타임즈",
-      "count": 5,
-      "sources": [
-        "세계로컬타임즈",
-        "더시그널뉴스",
-        "문화매일신문",
-        "뉴스티앤티"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "다문화교육",
-        "상호문화교육"
-      ],
-      "tags": [
-        "서산교육지원청",
-        "다문화교육",
-        "담당",
-        "교원"
-      ]
-    },
-    {
-      "title": "LG유플러스, 디지털 교육 누적 226회…시니어·다문화가족 지원 확대",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SMlNvSWczS0xaUFF4ZVlrOGJpaXdpaEFjWGoxa2U0SDhQNHNFbDR4VkdueTNoNlNvNHllbkVmUERlYXFjX0ZhaU0yV2R3QzlMN1E3eUN0OVVSajIxaHppblFzOEUzZw?oc=5",
-      "lead_source": "이로운넷",
-      "count": 4,
-      "sources": [
-        "이코노미톡뉴스",
-        "이로운넷",
-        "일요주간",
-        "나눔경제뉴스"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "다문화교육"
-      ],
-      "tags": [
-        "교육",
-        "lg유플러스",
-        "디지털",
-        "226회"
-      ]
-    },
-    {
-      "title": "김해 이주배경 학생 14명, 8개월간 학업 여정 결실",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHQ281akRXekFpS2oxa0pfbDlPcFpfNThkYUFWR2pGNnRFLVk5bDZiLUNLNVFnT0JBY2sxeUNGb0hNcG9EY2NsWXFXUVFfV0EwZUFnYUdHcHd3dkFjRHhUSmxfcnRINW90cENRcmxKYW4?oc=5",
-      "lead_source": "포인트경남",
-      "count": 3,
-      "sources": [
-        "포인트경남",
-        "경남경제",
-        "전국매일신문"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "다문화 학생 교육",
-        "이주배경 청소년"
-      ],
-      "tags": [
-        "김해",
-        "이주배경",
-        "학생",
-        "14명"
-      ]
-    },
-    {
-      "title": "LGU+, 노인·다문화가정 보이스피싱 예방 현장교육 200회 돌파",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WVlRTN3JEZEFyVGo3SnZReWxDbVV1YnVheHJMX2NZcHNTQVJjZWFxN1RhbXJCalB5RGxYMXkxQ2RQUkx3SjIzUXJmYzROVi1JZFUyY29ROFRYQnfSAWBBVV95cUxQUGlhUUF6dWZuNDF3dHlkbUl6R2c3a21ERmlhbmJRSm1MUVZLMkhUWmFxWXZnNEYxeGJYTE5jUEYxQjNJbVh4eklSQ2l1TVZQYmxfUTdIZllfTWZRbi1wUWE?oc=5",
+      "title": "'분당의 초교 태양절 학습지' 논란에 경기교육청 반박",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yU2JnY3QwZ3Y0WDk5VEJMWFJkSDdEN1BWRjJXTzF5MlJjaDVacGRick1pbTVmWklObFpjX3ptWVhYXzZtWGVxREtCcXViZ2JzOUtlSlBWMXYxNXPSAWBBVV95cUxPN3AtNTBZVUdFMEJ4Ymo1MEsxVmYtczBVUUs1ejZTc3JLYzhNbS04MHZZN1JuLWQ1cWpHRzJHaUl2eVZWalVxaE1XSmhIWldBdFd2Y3RKYUpRdVpUTDExOTY?oc=5",
       "lead_source": "연합뉴스",
       "count": 2,
       "sources": [
         "연합뉴스",
-        "인더뉴스"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "다문화교육"
-      ],
-      "tags": [
-        "보이스피싱",
-        "예방",
-        "200회",
-        "돌파"
-      ]
-    },
-    {
-      "title": "[단독] 북 명절 퀴즈가 \"우상화\"? 실제 수업에선 \"김씨 일가\" 비하",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqcGhhYVU0LXFJSkZfaGV6WGg5Q3dNNERzMFhRQnNUcEptMFpqYlV4ZTFWMk1CYVZjaGFJR3RsYjZHM3gzbE1kRjZ6VHNYMldWZkFRMy15blEwMnVzd0ZDUnJsc1A0VVA0dlhmMTR0blFiQ0VhVDNn0gF0QVVfeXFMUFVmU3lEMzRlbzJyeG1LbXRlUmN0LUJtd09vTWxVUnoxMk5aZHpFekNpOG5vMEpRUVR6ek54OXZCWWRkSGdteE4zaWs5VjI4WElXUlZuWElxT2t5N0hBbU4zRC1UQ1JvRjBObkVZYWMtWHlOY3U?oc=5",
-      "lead_source": "OhmyNews",
-      "count": 2,
-      "sources": [
-        "OhmyNews"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "통일교육"
-      ],
-      "tags": [
-        "명절",
-        "퀴즈가",
-        "우상화",
-        "실제"
-      ]
-    },
-    {
-      "title": "경기도의회 국민의힘 “북한 기념일 통일교육 논란…경기도교육청 책임 있는 대책 마련해야”",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HUVJ1Tkh3b0lzMGJMaXBFTG1rVnlkLTY2aXR2V0FNWW45blN4ejhGTk1ZZzkyVC1YZ0RzY3BoZVBjWmVsakd1Nk5tcFF4UmQzN2xEbzQtMGtLVmc?oc=5",
-      "lead_source": "한국글로벌뉴스",
-      "count": 2,
-      "sources": [
-        "한국글로벌뉴스",
-        "내외뉴스통신"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "통일교육"
-      ],
-      "tags": [
-        "경기도의회",
-        "국민의힘",
-        "북한",
-        "기념일"
-      ]
-    },
-    {
-      "title": "\"김일성·김정일 생일 언제?\" 통일 교육이 수상하다",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KMDMzRDk5dEdNSU5JYUxFeXJjNFJMUkl5Sm9rVlpCZTJIeFQtcXF1NzRUSC1WY1k0cnl4TEIyek5SLVI0eEdudHA3dl8xWTh0MmtRZUh5cnBzWjdWVlE1aDRGRHN3VHNlcG5VbW1nRVQ?oc=5",
-      "lead_source": "아시아경제",
-      "count": 1,
-      "sources": [
         "아시아경제"
       ],
       "locales": [
@@ -232,19 +136,219 @@
         "통일교육"
       ],
       "tags": [
-        "김일성",
-        "김정일",
-        "생일",
-        "언제"
+        "태양절",
+        "논란에",
+        "경기교육청",
+        "분당의"
       ]
     },
     {
-      "title": "\"외국인 조합원 해고철회\"…HD현대重 하청노조 노숙농성",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41UWJLLWFmWjlkNV9nYWM3UWNvQ0d4UHdxRWR1cWpwWlZsR2JTZTVRYzRUdGNmTUlKb0hFY0VjV3NMdTlTV2NSTXFYNTh2N3dWUnJqbGxWSnVJdmpJRl8tStIBeEFVX3lxTE1JMDdYVURzX3VEYnJQeXBqcHdELXlUX0NUYkJqRkdWZjFMc1BweG9xU3FvLUZac01vZUpnTmhpSnhlMGJUU0NMbGxGTDRZckJ6QmVqZVpwdmhUdVl2TXlJaUNaZFFRSmxGMXBVWEFkOXBxYVlnTTFKSg?oc=5",
-      "lead_source": "뉴시스",
-      "count": 1,
+      "title": "[부산소식] 부산시민도서관, 8일부터 크리스마스 북캉스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MVlc4eHU0aENnUjR5SHdiWkZZZmFhU2dFZmZhRnNKTVE2azVRcDRud25rc01xZHprV2J2akR1bTZUanFjQUtINURyMHJieXRhTjkzSDUxR1VMUm_SAWBBVV95cUxOaHlOS2ZnTVZZNzQtMTZBOVZrNXI1ejJoNDVVZzVQVldjdmdVNVRZLV8wZnl6bmY2UmhVcGZWSVAzVjF4cjdTQ1FqYU90U3Q2bGd1YUFQcjRITl9qYUsxMEk?oc=5",
+      "lead_source": "연합뉴스",
+      "count": 2,
       "sources": [
-        "뉴시스"
+        "뉴시스",
+        "연합뉴스"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화 학생 교육"
+      ],
+      "tags": [
+        "부산시민도서관",
+        "크리스마스",
+        "북캉스",
+        "교육소식"
+      ]
+    },
+    {
+      "title": "교육위, 예산안 심사에서 “학생 안전 및 교육권 총력” 당부",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SQUlJZm1WMmZVN0ZuZWotdXhyZ2JQZ0pLZzc3bzVETHNCWUIwODA0NkdEZkgya2lyRVkxakc5cWNqZXRKMVdVZGd0Q0JUWUlyODNoU1pBTTQweWVHX3BFLWF1VXp6NFJLbDZN?oc=5",
+      "lead_source": "충청메시지",
+      "count": 2,
+      "sources": [
+        "충청메시지",
+        "충청타임즈"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "교육위",
+        "예산안",
+        "심사에서",
+        "학생"
+      ]
+    },
+    {
+      "title": "나주교육 빅뱅, 나주문학영재의 내일을 여는 소중한 동행!",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TOUlTWkdEb29RanRsVnhPT200S0ZBZjRMZmZfV2poYm9DV25IcjNDT1lRbEFDb0lSdTZXMDdfb0dtUFRTTGJ1UkhXS1NUTFRvRVJDSE1FVXVLNlZJZ2Y0Y25JZlZMVU1mZWxNdEN3WVlFZ9IBckFVX3lxTE9TOUlTWkdEb29RanRsVnhPT200S0ZBZjRMZmZfV2poYm9DV25IcjNDT1lRbEFDb0lSdTZXMDdfb0dtUFRTTGJ1UkhXS1NUTFRvRVJDSE1FVXVLNlZJZ2Y0Y25JZlZMVU1mZWxNdEN3WVlFZw?oc=5",
+      "lead_source": "엔디엔뉴스",
+      "count": 2,
+      "sources": [
+        "엔디엔뉴스",
+        "더코리아"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "문학교육"
+      ],
+      "tags": [
+        "나주교육",
+        "빅뱅",
+        "나주문학영재의",
+        "내일을"
+      ]
+    },
+    {
+      "title": "대구시교육청, ‘다문화 감수성’ 교육 방향 모색 워크숍 개최",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jNXVaZExqQVhTbWFmckdmTEtKTzJsenFxMUk3VTdwTzBDRGNGRmtRNTJ1dzQ2ZFdNTUV3MWthbzdZNV95RU11YkF5SnFVc2FM?oc=5",
+      "lead_source": "뉴스미터",
+      "count": 2,
+      "sources": [
+        "뉴스미터",
+        "경남포스트"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화 학생 교육",
+        "다문화교육"
+      ],
+      "tags": [
+        "대구시교육청",
+        "워크숍",
+        "개최",
+        "다문화"
+      ]
+    },
+    {
+      "title": "민주평통 울산남구협의회, ‘2026 청소년 통일교육’ 개최",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VRGdLV1pwcXFYZDY1ei1oSEhyT2xjNzVWTUh1eXdybVZFRFlKb0Z3RklvcDZ2Ql9qUC01UDdUUGdUT1VFS1BhdFNNSkc?oc=5",
+      "lead_source": "시사일보",
+      "count": 2,
+      "sources": [
+        "시사일보",
+        "미디어투데이"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "통일교육"
+      ],
+      "tags": [
+        "민주평통",
+        "울산남구협의회",
+        "청소년",
+        "통일교육"
+      ]
+    },
+    {
+      "title": "부산 다문화 청소년, 김장으로 글로벌 나눔 12년째 실천",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00cW52QjBIckY5OVppdGZZVkhyR09vOHB2UDY4NXZ6bG9aY3dvcEFqc3FTVE05NkRXSk94NXhfNXhPVkZJUnRIR0JVbHhoSlBuc0k0WXhMOFFmNkRYT2VzcVFXMk4xZ9IBakFVX3lxTFBsWjRSUDRaLXhKY2ZaSnM4ZzhJVmNJYnpVS3YwUW9yMXBaUDMxUW80aHkybFFNMGxXMVF2OUFVSFBGc0lRNkpVTE9TMGptdnJaWkhtWHZJaXd4YTRYQ0VxQjlWRU5lcTNfc3c?oc=5",
+      "lead_source": "새한일보",
+      "count": 2,
+      "sources": [
+        "새한일보"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화 학생 교육",
+        "다문화교육"
+      ],
+      "tags": [
+        "부산",
+        "다문화",
+        "청소년",
+        "김장으로"
+      ]
+    },
+    {
+      "title": "부산소마고, 다문화 공감 교육게임으로 유네스코 프로젝트상",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5OTJwbElJSkhveE5pUVkxazdnaWhabUR4TTk1VkxNWlNKTjNkcHZlWndZbUlEd1NLZHFWX1ZxalNqVm9PRTVHdWt4TlFySllLRkQ1bC16NzRMcktIRjhmMWJxNng?oc=5",
+      "lead_source": "중도일보",
+      "count": 2,
+      "sources": [
+        "스마트비즈",
+        "중도일보"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "다문화",
+        "공감",
+        "유네스코",
+        "프로젝트상"
+      ]
+    },
+    {
+      "title": "안양시 가족센터, 2026년 사업 보고회 및 한국어 교육 수료",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kMFB4WWc5NU04Mmk2Y0V5MmlmUGxQdzNyQlBRNzEzV2xZTDh2OTh5eDhQUjZ3RTEyOVU5MGR1a2ZzcUFxZFJISW81YlltRWdLS0ZR?oc=5",
+      "lead_source": "경기헤럴드",
+      "count": 2,
+      "sources": [
+        "경기헤럴드",
+        "이로운넷"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "안양시",
+        "가족센터",
+        "2026년",
+        "사업"
+      ]
+    },
+    {
+      "title": "인천대, 재외동포·다문화가족과 동행…1653명 참여",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51UVdrRHJGWldlZzdKX2Z1bHlFTXZVWFh4RjUwcElQbTZNRlNyTTkzeEExZ3pweVhXeGJEbHBfMTg0NHlEOWZXZTlLR3g5VUhPdUEyQnNvM3lUOUhGeFdRSFJDQmlBdXFS?oc=5",
+      "lead_source": "일간경기",
+      "count": 2,
+      "sources": [
+        "일간경기",
+        "미디어인천신문"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "인천대",
+        "재외동포",
+        "참여",
+        "다문화가족과"
+      ]
+    },
+    {
+      "title": "전북 현대, 6일 인천과 홈 최종전…‘승리로 2026시즌 유종의 미 거둔다’",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTm9yRDNoTHl5ZlRPUGs2S0NnUDY3ay0xVHpkaXUxWndJWXBza1gtcGFkTHd4V3F5Y01ldHVsYVlpN2NTUE40Q2JMbEJSdVBaNmN5Tk9oNkZkX0tiWWdxTnB1dmVzX0FZVDBOazRPblAzX1U5bGpzOWtPeDBRa3hCb2RpS2RSVmM?oc=5",
+      "lead_source": "전북도민일보",
+      "count": 2,
+      "sources": [
+        "Hyundai Motor Group",
+        "전북도민일보"
       ],
       "locales": [
         "국내"
@@ -253,10 +357,54 @@
         "현대시"
       ],
       "tags": [
-        "외국인",
-        "조합원",
-        "해고철회",
-        "hd현대重"
+        "6일",
+        "인천과",
+        "최종전",
+        "승리로"
+      ]
+    },
+    {
+      "title": "정자유스센터, 경기도청소년자원봉사대회서 성평등가족부 장관상 수상",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wbWoyajlVQjYtSWI1clJMMFpsWWNmR0xmV2VreDA1ZVlYdlVQbEozS2IyRG5oS2NfNnhnaS1xdGpPOV8zRGxTYXItaW92QUNpM3AzMGYzTm00bTJWNDR3SG5rRTY?oc=5",
+      "lead_source": "매일일보",
+      "count": 2,
+      "sources": [
+        "매일일보",
+        "시사일보"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "이주배경 청소년"
+      ],
+      "tags": [
+        "정자유스센터",
+        "성평등가족부",
+        "장관상",
+        "수상"
+      ]
+    },
+    {
+      "title": "현대카드, 크리스마스 마켓·연말 파티 개최",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EYmFzR3AyNnJFejhzZDRrTWRhWVNQcVRWVnNaWjRJZ19IM3ZFajhaQXVUQ2J5MVFpT0M3bjhaVmdJRk5zdzZiUWMwTWUwNVZLNEpnVndFV2JINEd0Qm9ZRDJPLURQUQ?oc=5",
+      "lead_source": "PRESS9",
+      "count": 2,
+      "sources": [
+        "인사이트코리아",
+        "PRESS9"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "현대시"
+      ],
+      "tags": [
+        "현대카드",
+        "크리스마스",
+        "마켓",
+        "개최"
       ]
     },
     {
@@ -278,27 +426,6 @@
         "지원",
         "넘어",
         "자립"
-      ]
-    },
-    {
-      "title": "1500만번 달린 세종 공공자전거 ‘어울링’… 세종시 산하기관 최초 대통령 표창",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ha01TNjZldnFPZU1hS0lKSDlhaVdhOHM5RkVjb1hhVkQ5OXJDRlZ0clBMcTRoa2I1ZzByQmctNXVGbVlESFhSNEtmY29NcUJrSm5JcG9zNFNiWmw3TWdkaEtXd2hCSWJQVExV?oc=5",
-      "lead_source": "현대경제",
-      "count": 1,
-      "sources": [
-        "현대경제"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "현대시"
-      ],
-      "tags": [
-        "1500만번",
-        "달린",
-        "세종",
-        "공공자전거"
       ]
     },
     {
@@ -365,54 +492,33 @@
       ]
     },
     {
-      "title": "HD현대, 1조 원 규모 LNG운반선 3척 건조 계약 체결",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OOGVXUFZ3RGFyUmlpRDBBbGUwSmdFOUh4TDRRa0JWc3J4U3R4V3VuU0w3a3lVV2V2bTY1Vk9Sd3gzeGVFMmZGc3VPMFNZNWhhUkFjbkVCMXJXenlVS2YtatIBYEFVX3lxTE5OOGVXUFZ3RGFyUmlpRDBBbGUwSmdFOUh4TDRRa0JWc3J4U3R4V3VuU0w3a3lVV2V2bTY1Vk9Sd3gzeGVFMmZGc3VPMFNZNWhhUkFjbkVCMXJXenlVS2Ytag?oc=5",
-      "lead_source": "연합뉴스",
+      "title": "KB국민은행, 청년 IT 인재 양성 위한 'KB IT's Your Life' 8기 모집",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zODE4RTlvXzdUaGVIVzBZdmJ3MnRhVU9mSGh1cXNhbHI3MXpfWDZsT1U1Wl96M1d4Q3JQOG04RlNRNUJvWVctU2dmSUM1Y29TTDh3ZjZlOXFpa3I2UXBuSmV0Y3BBQQ?oc=5",
+      "lead_source": "www.seou1.com",
       "count": 1,
       "sources": [
-        "연합뉴스"
+        "www.seou1.com"
       ],
       "locales": [
         "국내"
       ],
       "keywords": [
-        "현대시"
+        "상호문화교육"
       ],
       "tags": [
-        "hd현대",
-        "1조",
-        "규모",
-        "lng운반선"
+        "it",
+        "kb국민은행",
+        "청년",
+        "인재"
       ]
     },
     {
-      "title": "HD현대일렉트릭 59만2000원 마감…6거래일 연속 상승",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SWllPZnR2bEdzcUZodzRibTg2OWc4Rk14alFCNlFyWGxhWF9WaEo5a2ItNV94WWdIY3E5ZnpVWTRJc3dqcDVpUEpCblJGOEF5d2NtVzFhZHR0MmlzQUdWVnFKa0FPUQ?oc=5",
-      "lead_source": "비건뉴스",
+      "title": "LG유플러스 디지털 교육 226회… 다문화가족·외국인으로 확대",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PX3JYdUl5U0JERzIxY0NlQjdNdXRCTzFjZHUtNVVtUFROX0ctb1hlaUY2YlE2aVJkQW9WeU1sa1ZIS2kwamJ1cDZheXFqQXQ5TlVMejlyTU9QWFNHVmlXUUJaX01seFA4ZE1zRUpB?oc=5",
+      "lead_source": "이코노미톡뉴스",
       "count": 1,
       "sources": [
-        "비건뉴스"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "현대시"
-      ],
-      "tags": [
-        "hd현대일렉트릭",
-        "59만2000원",
-        "마감",
-        "6거래일"
-      ]
-    },
-    {
-      "title": "LG유플러스, 디지털 교육 확대…시니어, 다문화가족 대상 AI 활용 지원",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BTDduajlucmIydnJaUWxXcTE4RVE5X2liNlcyemQ4VFpXaXNfSkZYWkF5YndjNWxVbFZOV0ZGaWFCdTFEdjE2dTRsRlp1bVkzb05wRUREdlNBR09SYnpoeW5zRDQwQkpHOVJXQ1ExUGIzd1BkdlFUOA?oc=5",
-      "lead_source": "스포츠조선",
-      "count": 1,
-      "sources": [
-        "스포츠조선"
+        "이코노미톡뉴스"
       ],
       "locales": [
         "국내"
@@ -424,28 +530,28 @@
         "lg유플러스",
         "디지털",
         "교육",
-        "확대"
+        "226회"
       ]
     },
     {
-      "title": "LG유플러스, 시니어·다문화가족 디지털 교육 확대...격차 해소 나서",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3d3NfVlNnRlExdEdUTnBnb3MtT0F2UTB4R1pfZklCTVBKSlF1a0VUakNVVWRoMFZjQ2dwRlJvNEhMQ2xDQUFGR25kaUwzSi1mZTV4V2VLOEZhTHJ6b1JBRExvaTRBbmlr?oc=5",
-      "lead_source": "레디앙",
+      "title": "Vai trò thầy cô đang thay đổi thế nào khi AI vào lớp học?",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUU81aERwd1VneFdFVXhDbFFENFMwRkVvZ0ZndThRY1RDOU5XVzVpTnpXRTJfU2V0SFFpbkUyZmxETzMtTzM1Tm9Gd1JZNWlxQnc2eHc3WjFrVW81XzZkQ21BY0hGWjVlV1pUMEhDTFBIMnhFYWNKSUdfa1V3dThrYmdfV0N6REV2cGc?oc=5",
+      "lead_source": "Vietnam.vn",
       "count": 1,
       "sources": [
-        "레디앙"
+        "Vietnam.vn"
       ],
       "locales": [
         "국내"
       ],
       "keywords": [
-        "다문화교육"
+        "문학교육"
       ],
       "tags": [
-        "lg유플러스",
-        "시니어",
-        "다문화가족",
-        "디지털"
+        "vai",
+        "trò",
+        "thầy",
+        "cô"
       ]
     },
     {
@@ -470,24 +576,45 @@
       ]
     },
     {
-      "title": "[Issue Hot] 초등학교에서 김일성·김정일 생일 교육?",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZVGlMUWZCTlZVV2JmdmQzc0ZuTV9yTi0zelZNNWFlTXJUTkU0U25lMkhsMy1YQmpPS0ZzcV9FcDNHQkxiNFo1OElfVWFaZmo4Z05oQ0JfT2ZHWTlrQ0RqeDE0aGZsVDcwbHlZbUNVQUV5QQ?oc=5",
-      "lead_source": "미디어시시비비",
+      "title": "[MK 골든크로스 돌파종목 : 현대건설(000720) & 삼화전자(011230)]",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HMEdSY3ViamkyUi0tbk85T1hpc0Q5Ry02ZUdMRzhROGpkd2NnNUtUQVhiYUhlTl9uSWlPdkFndlF1aHF1THA1LTdqMmgwVnk2M0E?oc=5",
+      "lead_source": "매일경제 마켓",
       "count": 1,
       "sources": [
-        "미디어시시비비"
+        "매일경제 마켓"
       ],
       "locales": [
         "국내"
       ],
       "keywords": [
-        "통일교육"
+        "현대시"
       ],
       "tags": [
-        "issue",
-        "hot",
-        "초등학교에서",
-        "김일성"
+        "mk",
+        "골든크로스",
+        "돌파종목",
+        "현대건설"
+      ]
+    },
+    {
+      "title": "[기고] 여명, 내일을 잇다 ④ 가르칠 이유가 없다고 말했던 날",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EVTNFa09ZSHpBTi1OLVpiTEJsNzA3eUxmVmhBRkpYRGQ4NVNoeHJzV1gteWZBUHkxVTZUZjVuSWRKd29tNmN2SVpKeDJmTFoy?oc=5",
+      "lead_source": "경남포스트",
+      "count": 1,
+      "sources": [
+        "경남포스트"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "북한이탈청소년"
+      ],
+      "tags": [
+        "기고",
+        "여명",
+        "내일을",
+        "잇다"
       ]
     },
     {
@@ -512,12 +639,12 @@
       ]
     },
     {
-      "title": "[똑똑한교육] EBS, 아이스크림미디어, JPT, 현대문학 이민진 사인회, ‘마이크 쥔 거인들’, 비상교육",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KY2xpRDExWEY3OWlld0tidUVJOVcxZEd0c1hWdHdYSFlCRFhlV0ZiQjBYRzJQcnMyUnNINjRpcjRmUDgwR0JyYjk5MmVNd3J5TTBCYjlZN1pGM1E?oc=5",
-      "lead_source": "에너지경제신문",
+      "title": "[기획특집] 행복한 작은학교 (114) 상주시 낙서초등학교",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83RkQzRS1HM0NCY0s0X0IxV2d5U0RISDZLelJIeE1ISGluanBMbk5yc3BPOFFiYnlkWDdsUUowSnVxNnFvbEJjdlFsUnB6a012d3I2MmJ0R2k?oc=5",
+      "lead_source": "경북신문",
       "count": 1,
       "sources": [
-        "에너지경제신문"
+        "경북신문"
       ],
       "locales": [
         "국내"
@@ -526,15 +653,15 @@
         "문학교육"
       ],
       "tags": [
-        "똑똑한교육",
-        "ebs",
-        "아이스크림미디어",
-        "jpt"
+        "기획특집",
+        "행복한",
+        "작은학교",
+        "상주시"
       ]
     },
     {
-      "title": "[미래 직업 칼럼] 리뷰문학도서관 사서",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1raFBiMW9XM1NscjExeWd4YlNlN1lCYm91X3E4MXk1eFprTmlDR1paWWFTZDZ2SWgtM3BPQ3BB?oc=5",
+      "title": "[미래 직업 칼럼] 식물사서",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1tWTVUejVKM1paWUpldEdTZ3BzYjFaSHRhUGlUcnY1MkcyTm80d1hXZ00yNEFybGVYMkVUY0ln?oc=5",
       "lead_source": "강건문화뉴스",
       "count": 1,
       "sources": [
@@ -550,28 +677,28 @@
         "미래",
         "직업",
         "칼럼",
-        "리뷰문학도서관"
+        "식물사서"
       ]
     },
     {
-      "title": "[보험브리핑] 현대해상, 연말 가족행사 '온 동네가 초대합니다' 개최 외",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hWUU1SmJFNXpLbmNDc01jZmtEZkFGM2tpWVhtRVhocFFfX0p3WHMtUU11d1JSMjJIQWtkTjJnYlhPLUdVNHlIUkdSeFkwLVQ2cXhtdkNqOUQ3RTF0U1hqeG5RT0ZaZXZFaXc?oc=5",
-      "lead_source": "서울파이낸스",
+      "title": "[사설] 김일성 부자 생일 외우는 게 통일교육?",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UcjBaaEQ4akt3NUtBNlFJaEZ1UmJtZTlOTlhrRFg3N0czYUhqcUtUcV9hakdVZVVTOF9wd1VRRXZyeGxvYmVTRlB5dTBieHpQakxndnktY9IBXEFVX3lxTFBQNmZmY1U5dlNRZXZmMW9WV0ZRRXBCdXdPbGVMbkZpOHdkS3IyNTZ2V0pQRTNJY2gxeXdTOU5RZUZWM0Z2Q3VMVzRmMVZUekFQWWhiSDFaOS1uLUNq?oc=5",
+      "lead_source": "기독일보",
       "count": 1,
       "sources": [
-        "서울파이낸스"
+        "기독일보"
       ],
       "locales": [
         "국내"
       ],
       "keywords": [
-        "현대시"
+        "통일교육"
       ],
       "tags": [
-        "보험브리핑",
-        "현대해상",
-        "연말",
-        "가족행사"
+        "사설",
+        "김일성",
+        "부자",
+        "생일"
       ]
     },
     {
@@ -659,33 +786,33 @@
       ]
     },
     {
-      "title": "[아침 뉴스픽] 2일 충남…천안 축구역사박물관 사업비 50억→306억원·충남 5058억원 투자협약",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBhRHBMSlZhbnIxSUlidnFIX3RHamJ3dWhTeHJfSWI2MXBoLV8zY1dlVzBrWC1LUGNJZjUtS1gzc1BLbjg?oc=5",
-      "lead_source": "천안신문",
+      "title": "[조용호의 문학공간] ＂어떤 신에게 우리의 아이를 제물로 바치고 있나요＂",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPLXNwUVkzdDkyMVhvQ3cyNHhPNktyZDJubDhzWlhwMGM1aUp2YUgwVHZrMFNWalUzbDd6MENsdjJ4UG93Vmp1b1JoNTFLeHNkeGZz0gFTQVVfeXFMUE8tc3BRWTN0OTIxWG9DdzI0eE82S3JkMm5sOHNaWHAwYzVpSnZhSDBUdmswU1ZqVTNsN3owQ2x2MnhQb3dWanVvUmg1MUt4c2R4ZnM?oc=5",
+      "lead_source": "KPI뉴스",
       "count": 1,
       "sources": [
-        "천안신문"
+        "KPI뉴스"
       ],
       "locales": [
         "국내"
       ],
       "keywords": [
-        "다문화교육"
+        "문학교육"
       ],
       "tags": [
-        "충남",
-        "아침",
-        "뉴스픽",
-        "2일"
+        "조용호의",
+        "문학공간",
+        "어떤",
+        "신에게"
       ]
     },
     {
-      "title": "[청송·영양 24시] 청송군, 4일부터 ‘바람과 여백의 풍경’ 전시",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oTmd0QkgyMUh4RTBLM0d3YVFhaEFxUmRYTTVQVzlkYVJ0S0dqRDMxSy1vMUgzYXNiZDFkZnNYUDhqbjBHczU4Y1BXTmR3QkFMb0h5UHBNSmpfYUZoQ3M4ZkdQTThyZ3dTOUNOZXVaVdIBc0FVX3lxTE5kN210ZHZBVFJBbDhNTWN0N1F1LVpSYXZhTDJlRU5NblpIeTVSMXFTZDEtbGdvOGpoWW1UX3l6OWtmYi13bThwbzhzQlEtSWJ3TWdaX1lvTndOQWRGdFZpSDNLaXZlLVphZkxidHhHZEo2S2c?oc=5",
-      "lead_source": "시사저널",
+      "title": "[종목 브리핑] 현대엘리베이터 22일 주총서 이사 후보 선임안 상정",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3ZGF6NGtTMVI0OVRyMDh2QjgzNUhqMnMtSzJROWFzcVJRdkZCbWtjOUJBU0wxTWdVRFNsMC10WVNwNEZEOXpoeUdiQkZ3cUxYMVA0c3B0YTZhWEROa3BLLWtyX1JBQQ?oc=5",
+      "lead_source": "비건뉴스",
       "count": 1,
       "sources": [
-        "시사저널"
+        "비건뉴스"
       ],
       "locales": [
         "국내"
@@ -694,19 +821,19 @@
         "현대시"
       ],
       "tags": [
-        "청송",
-        "영양",
-        "24시",
-        "청송군"
+        "종목",
+        "브리핑",
+        "현대엘리베이터",
+        "22일"
       ]
     },
     {
-      "title": "[팩트체크] 초등학교서 '김일성 생일' 가르쳤다? \"친북 교육\" 따져보니",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiX2dpd21obmU4dUFxeEtTN3N4M3FJN0g3Y00zVC1GMmtHMnJzWnZCY2NtckJad1dzNjNLZjhsZGtVZTlSNXF0Mk5jYzNQZjdRQzBJ?oc=5",
-      "lead_source": "네이트",
+      "title": "[팩트체크] 초등학교서 ‘김일성 생일’ 가르쳤다? \"친북 교육\" 따져보니",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KWGlubENQRTI2NW5MQm9hZWpyTHEwTGwzR0hvM1VPV0ZlWEt2RWI3TGt4czIweEp1eWQyWHllNTRTclE1S0JCRDFxb3dHYkRMUkRTdw?oc=5",
+      "lead_source": "JTBC",
       "count": 1,
       "sources": [
-        "네이트"
+        "JTBC"
       ],
       "locales": [
         "국내"
@@ -722,54 +849,12 @@
       ]
     },
     {
-      "title": "“고향 통영서 울려 퍼진 ‘꽃’과 ‘처용’”",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KM1JweDRIcDVQTUpSZ21GUWdvUG54eUlnano5VWp6RHlFMlhlOXNoUGhEOF9JeEE2MnhaUEtZbWFlRTNLQmVkOWNjamZnbkF4ZDdaT3dPUlRDVkJUSkVGT09BdHlVSUVCYWUxWXNB?oc=5",
-      "lead_source": "한산신문",
+      "title": "“북한 친구들의 일상 이해하고 평화통일 꿈 키웠어요”… 민주평통 군위군협의회, 초등학생 눈높이 평화통일교실",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5INUQ3TkZmYmcxWDJDY3NMTVpVXzJCWWJRUktFT1BiX0JsLWZyTklibDF3YVp6bVotdHR1UXV2a2ppSGRQOGx6VnNxR2xGMVBpTFBTNGtkcEl4Z0tnYXBJSC1CTlVkNHhxbWhESl9KZUnSAXRBVV95cUxPaHZDTlJyakdlNFBwbnlYYnNNaGFiMlBvYmVWYnFvT2xrMFdQNzdnNWdTSjd6YnFTakJyY2FTQWduamY3QWJtUzRXNWNLcXItZWliSjF4ZW1McmZ3R0tuVGJueUVhUHZEWWV5X2MyTi0ySUo0Uw?oc=5",
+      "lead_source": "이뉴스투데이",
       "count": 1,
       "sources": [
-        "한산신문"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "현대시"
-      ],
-      "tags": [
-        "고향",
-        "통영서",
-        "울려",
-        "퍼진"
-      ]
-    },
-    {
-      "title": "“김일성 생일은 언제?”… 초등생 통일 교육 학습지 논란",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjUzamtNWE5GWVFEY2ZpRENLdnFobjIyT2k4N3FlM3JCM3F5M1FuLUEtTXVsMW5KdExRbnNHbnJKSUdiM2lnTWE1a24zZU9nXzRlOUViOG5DQkxVdUFmZC1IbXF0M1Itc0pOQ3hVTEFWMnBCTnNoTjBtS01FVEVrejVYSTdJYXV0OGfSAZ4BQVVfeXFMUFpsVkxCcEpFZ3c2YV9OeG1oMmlZQVdMeHN5dHpVSS1BNTV3cGJ2RzNCaHpkSmM0ZUdjWm52dm5Wajh0d1ZneW1hV3hhQ2dVb2E0MEJiWW1kX2dNMXVJUl9FbEYxd3dnQTh2LXFPVUZxMEtMWEJCaGY4dTNrZEZQRU1qc3hld2lwMDd5djBXZDdBUEpTQjNNMS1QZ2xZdHc?oc=5",
-      "lead_source": "Chosunbiz",
-      "count": 1,
-      "sources": [
-        "Chosunbiz"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "통일교육"
-      ],
-      "tags": [
-        "김일성",
-        "생일은",
-        "언제",
-        "초등생"
-      ]
-    },
-    {
-      "title": "“북한 기념일 웬말”…초교 통일교육 시끌시끌",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11UHMtYWVLYnQ4YTVabUFhSDhMYkdJRF9nUTNHNTlvN0NKYmxrdVFaRVhuS2ZSMGxUNl9FMUV3bVU3WXVaZ0Y4aXRmdHM5MnFiV1VJRENQeGNtZ1RlZ05hbkc2d0tBU0JFN21lenUybXM?oc=5",
-      "lead_source": "인천일보",
-      "count": 1,
-      "sources": [
-        "인천일보"
+        "이뉴스투데이"
       ],
       "locales": [
         "국내"
@@ -779,30 +864,30 @@
       ],
       "tags": [
         "북한",
-        "기념일",
-        "웬말",
-        "초교"
+        "친구들의",
+        "일상",
+        "이해하고"
       ]
     },
     {
-      "title": "“제주 가족정책에 이주배경 가족 포괄해야”",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NYTdncEJpeE85eEw2eVUxUzRLU3ZyRW1OOXBteEtBREl5RV93cERka19uX0RPcnpsOWhpQWo3cEsxUGxld0dYa0hURGRFZlFfd0xUN1BBc3l2VEpYMnN6ajRSZHR3NUVmaUtDMw?oc=5",
-      "lead_source": "제주매일",
+      "title": "“이웃으로, 함께 살아가는 대림동 내일을 그리다”",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lbFI2NE0zZ054OWloc254ZkZYUl9yUjZXVGJHcTFJSDdOM1pyd3oyZVVuU1psUVZDMFVUeTYzd2RXVTkzZXBwR04wdnBsMUV4NHlyVV9TemhrV2VpMlNxVVV1R1BHdzNQbEE?oc=5",
+      "lead_source": "영등포투데이",
       "count": 1,
       "sources": [
-        "제주매일"
+        "영등포투데이"
       ],
       "locales": [
         "국내"
       ],
       "keywords": [
-        "이주배경 청소년"
+        "상호문화교육"
       ],
       "tags": [
-        "제주",
-        "가족정책에",
-        "이주배경",
-        "가족"
+        "이웃으로",
+        "함께",
+        "살아가는",
+        "대림동"
       ]
     },
     {
@@ -848,12 +933,32 @@
       ]
     },
     {
-      "title": "개성만월대 상설전시 구축 및 운영을 통한 미래 세대 역사·통일 교육 협력체계 마련",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2NCTUpHTEh5dk9UVVRXWnppenlpWVdxOHlWX0FNbV9UX2VSeHFCbVBaYXZBRGFjS0duekExVlBsLU42c1gtdWkzb0tOTWlNN0hVWXMyTFZ6alFBcGpuOXFmVVo1TU5hUUtuNk1qazF3VFZ2WmtQbEY0THN2c1k2R0R4VkZRalJURFZr?oc=5",
-      "lead_source": "서울Pn",
+      "title": "◇내일의 경기(5·6일)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Nb1dLWU53QThhSzhraUxGdUVweHNIdVdFaTJQYnFDdXpyNHcxSldPVHdVRHVvSjdhMmdyM1lsWWhKc0lyU19wMnlOQ2dYSzBub09LTVpCcnZ1U03SAWBBVV95cUxNVjFUallfZkswVktvUGF2VHhsdlcyYjNBSHZzV0NudjZwSjQ4eGVPaW1JZ0tRZUltUFRZdHFMRG5HVzVGQWVYNnljVld2UXpJbWdIU2RaTmR4YjhXRjFXbHY?oc=5",
+      "lead_source": "연합뉴스",
       "count": 1,
       "sources": [
-        "서울Pn"
+        "연합뉴스"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "현대시"
+      ],
+      "tags": [
+        "내일의",
+        "경기",
+        "6일"
+      ]
+    },
+    {
+      "title": "거제고 3학년이 묻고 통일학자가 답한 ‘한반도 평화공존’",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nenBNWEVGcmc5MlJzSVVsOHUxaFV0UmRucmRtZVZJZ2tvUi1PMXJEZmtuelVjRXF1Umxhazc5cGR4NDEzN2t6djhIY1I4Vl96b1RrRGNYak9sQzBSbkFNczk2c0Z0RzdhU1VGYzBiNGM?oc=5",
+      "lead_source": "거제타임즈",
+      "count": 1,
+      "sources": [
+        "거제타임즈"
       ],
       "locales": [
         "국내"
@@ -862,10 +967,10 @@
         "통일교육"
       ],
       "tags": [
-        "개성만월대",
-        "상설전시",
-        "구축",
-        "운영을"
+        "거제고",
+        "3학년이",
+        "묻고",
+        "통일학자가"
       ]
     },
     {
@@ -890,12 +995,117 @@
       ]
     },
     {
-      "title": "경기도의회 김일중 의원, 경기도교육청 통일교육의 객관성 문제 제기",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rU1hOVDd4dkNoRUZNU2xMQmFTUGo2a1JRbUNJRjNOdXNselRfbXVEaWstdkVsRFlOWGZ3YzZJTHRvR3B4ZHIxT0lidXJwSU0?oc=5",
-      "lead_source": "김포시민신문",
+      "title": "경기도교육청 \"분당 초교 통일교육, 정당한 교육활동… 이념 논쟁은 수업권 침해\"",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpRS1YalNIc203Uy1TSGdxdTI2SmU0OWJKRVdDMjdZU3pxYU9xYWhTWmE3TXVJSUdzUjVwNDdKZjA4WWhSLXZRdzZjMEtRNmV6VnQzV1lhVnk2Ym1VY2ZVUFZhS3pVbTJXd1E?oc=5",
+      "lead_source": "선데이광명",
       "count": 1,
       "sources": [
-        "김포시민신문"
+        "선데이광명"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "통일교육"
+      ],
+      "tags": [
+        "경기도교육청",
+        "분당",
+        "초교",
+        "통일교육"
+      ]
+    },
+    {
+      "title": "경기도교육청 “통일교육 수업은 교사 자율 판단”…교육활동 보호 강조",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sUnVpU3FhWG5iNUdrM0ZFbG95WEVDMVFONk9UaUJ4dFozM2J3Z2xfYVN1clVlRVVWQm1JdWtMQWNhTHJmRTA3RE5peU1Fdkh1dWEwSlBCb2x3a1pzZ0pyTC13Z0VuOWNabDZpU3hGNHUtbjZveHBQbE43THU?oc=5",
+      "lead_source": "비욘드포스트",
+      "count": 1,
+      "sources": [
+        "비욘드포스트"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "통일교육"
+      ],
+      "tags": [
+        "경기도교육청",
+        "통일교육",
+        "수업은",
+        "교사"
+      ]
+    },
+    {
+      "title": "경기도교육청, '태양절 학습지' 논란에 \"교사 수업권 보호\"",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCcnh1TkRtdldNMGt0SXJmdHhtV2hZbEkwdDBkdk9VOWQ5UEZ1TmRTRVdhdFZ6dm1EMkJlWjV4Y0RRSkljX0t2M2V5OUNOX2xPMFJsUmhwazZydw?oc=5",
+      "lead_source": "파이낸셜뉴스",
+      "count": 1,
+      "sources": [
+        "파이낸셜뉴스"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "통일교육"
+      ],
+      "tags": [
+        "경기도교육청",
+        "태양절",
+        "학습지",
+        "논란에"
+      ]
+    },
+    {
+      "title": "경기도교육청, 초등학교 통일교육 논란에 공식 입장",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15WHg3aURBQ2p4NmxWSDVsa0RBR0ZhYWRVcDllODYxSWdsSzFqOC1sZFJoX1otZ3R0NmVmTHdtNHNsQkVtT3pESkpoazR6WmZib0kzdXNNN3lXcmptdlNaQ2RR?oc=5",
+      "lead_source": "www.timess.co.kr",
+      "count": 1,
+      "sources": [
+        "www.timess.co.kr"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "통일교육"
+      ],
+      "tags": [
+        "경기도교육청",
+        "초등학교",
+        "통일교육",
+        "논란에"
+      ]
+    },
+    {
+      "title": "경기도부천교육지원청, ‘2026 RAS 우수 실천학교’ 현판 전달식 개최",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91Q3kwcGd2MWQzNFc1ZnpoNnRVbFMySUZSRVJmNFJHMFliUzhXbE0zZzZHeXFLQ2hjQXlPWkE1TENybjVFM096cw?oc=5",
+      "lead_source": "ibs뉴스",
+      "count": 1,
+      "sources": [
+        "ibs뉴스"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화 학생 교육"
+      ],
+      "tags": [
+        "경기도부천교육지원청",
+        "ras",
+        "우수",
+        "실천학교"
+      ]
+    },
+    {
+      "title": "경기도의회 국민의힘 “북한 기념일 통일교육 논란…경기도교육청 책임 있는 대책 마련해야”",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HUVJ1Tkh3b0lzMGJMaXBFTG1rVnlkLTY2aXR2V0FNWW45blN4ejhGTk1ZZzkyVC1YZ0RzY3BoZVBjWmVsakd1Nk5tcFF4UmQzN2xEbzQtMGtLVmc?oc=5",
+      "lead_source": "한국글로벌뉴스",
+      "count": 1,
+      "sources": [
+        "한국글로벌뉴스"
       ],
       "locales": [
         "국내"
@@ -905,114 +1115,9 @@
       ],
       "tags": [
         "경기도의회",
-        "김일중",
-        "의원",
-        "경기도교육청"
-      ]
-    },
-    {
-      "title": "고교학점제 국어과 완벽 대비, 고등인강 밀크티 국어 진로·융합 선택과목 강좌 전격 오픈",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55TWttMi1oT1pITV9QUzFuR1hXNHI5WDFnT2NKZkc1VGUwT0loRzhHMGwtdk5RWGEwRDhXY01zeUFGamVUUnlaZjJLNm1RVE04ZTZqQVJaSWZnV1FjVG9FNDlwaUtBOHhCdkRwUg?oc=5",
-      "lead_source": "파이낸스투데이",
-      "count": 1,
-      "sources": [
-        "파이낸스투데이"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "국어과 교육과정"
-      ],
-      "tags": [
-        "고교학점제",
-        "국어과",
-        "완벽",
-        "대비"
-      ]
-    },
-    {
-      "title": "고영범 작가 연극 무대 올려…이민 1세대 삶 다뤄",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IbERKVjR0TnBXRlgxT0ZrdFllQXpFbjJTaW1LTlM5STRQM010UllJRGdwaENZSUZLUXlVWXQ3UThGN1d5V29la1FkOUE5N1lJMG5F?oc=5",
-      "lead_source": "شبكة تواصل الإخبارية",
-      "count": 1,
-      "sources": [
-        "شبكة تواصل الإخبارية"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "문학교육"
-      ],
-      "tags": [
-        "고영범",
-        "작가",
-        "연극",
-        "무대"
-      ]
-    },
-    {
-      "title": "교육위, 예산안 심사에서 “학생 안전 및 교육권 총력” 당부",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TOFJsTWFnRXFCTE5kNEFKaXNRa29pTlZHSU1VNW5vXy00bWhSeDBCdG5tdW9nQWhJUmExbHViQmtVMlRPTHpUNDRTckRwT19YcXdwZWE0ZG9DN19vWWtLYnpMa3VDVTds?oc=5",
-      "lead_source": "충청타임즈",
-      "count": 1,
-      "sources": [
-        "충청타임즈"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "다문화교육"
-      ],
-      "tags": [
-        "교육위",
-        "예산안",
-        "심사에서",
-        "학생"
-      ]
-    },
-    {
-      "title": "교육재정 줄어도 학생 안전과 교육권은 지켜야… 충남도의회, 교육복지 후퇴 우려",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02ZFlJdTFHakc2QTdOYU1IRE9LYk1CX0YxYzNvdVpSbVd5QkZfM0hUSnNKY0NLRWpCcUV4UXlqZTN0VzYwYjhjeTRDb2d2bFkyNUZtQnJnRlRPclBaRjB5UDlpcWRUcVJOam9n?oc=5",
-      "lead_source": "충청시사신문",
-      "count": 1,
-      "sources": [
-        "충청시사신문"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "다문화 학생 교육"
-      ],
-      "tags": [
-        "교육재정",
-        "줄어도",
-        "학생",
-        "안전과"
-      ]
-    },
-    {
-      "title": "구로구, 청사 내 '기부 연계형' 일회용 컵 무인자원회수기 도입…전국 최초",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tVV9XMWQ4ZnVDaC1vb2MzU1dTMnVwcndlMkNadmgtODlVdm1MSTN6RlMyZFJJWC1sa25wdTU3NzJVczhQV0lkeUlOTVJvcmd1aWEyM3duYlQwelE0RXd3TWY1MW1SUQ?oc=5",
-      "lead_source": "www.seou1.com",
-      "count": 1,
-      "sources": [
-        "www.seou1.com"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "상호문화교육"
-      ],
-      "tags": [
-        "구로구",
-        "청사",
-        "기부",
-        "연계형"
+        "국민의힘",
+        "북한",
+        "기념일"
       ]
     },
     {
@@ -1034,6 +1139,111 @@
         "넘어",
         "쌓은",
         "문화교류"
+      ]
+    },
+    {
+      "title": "국제교육원, 유네스코학교 운영 성과 공유 및 협력 강화 : 네이버 블로그",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVh1RWhrZFdEam9CWXJIZXZlS2Q3VmFnbHdlcVRqMHpHbURGaVB4bHM1eFJzRC1IVGRUVzdzbk1Bam0zbHpoRHdTZEYxWDdSSmJ1WGtLY3FyVHZfX1BneHd0VGVJTzFaWGp3Y240V1Z3NjBNc2FvT3k3Y1hXNkpmenBQMWpUTGpvTExLdE9fWQ?oc=5",
+      "lead_source": "Naver Blog",
+      "count": 1,
+      "sources": [
+        "Naver Blog"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "국제교육원",
+        "유네스코학교",
+        "운영",
+        "성과"
+      ]
+    },
+    {
+      "title": "국제라이온스협회 전남동부지구, 결혼이민자 정착에 통큰 나눔",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GaWQ1MWg3THRnd2x6Ulp4bGNhRFFvTHozYXh2M3R4bkh5Z3FfWF9fWGhwd01namlZbVZMOEtoX0tndTZJNDE2azFCeExKV1djLVJBR0tMY2lNcXlmdEpxQzE5THNkTjN4?oc=5",
+      "lead_source": "남해안신문",
+      "count": 1,
+      "sources": [
+        "남해안신문"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "국제라이온스협회",
+        "전남동부지구",
+        "결혼이민자",
+        "정착에"
+      ]
+    },
+    {
+      "title": "군남초·중, 베트남 호라이즌 국제학교와 MOU 체결",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtZkMyREEyb2xPUXJRTGhpTm9HY1JpM0JxWnpMdGctVzFVMkVrdnlfV2YybWplMGs2TWxjMVItSlZRUkpZbngwTm9ncE5IWGxNdGJkZFo0Nk1EWHRNYUtz?oc=5",
+      "lead_source": "한국교육신문",
+      "count": 1,
+      "sources": [
+        "한국교육신문"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "상호문화교육"
+      ],
+      "tags": [
+        "군남초",
+        "베트남",
+        "호라이즌",
+        "국제학교와"
+      ]
+    },
+    {
+      "title": "군위군, 미래세대에 평화통일 공감대 형성시키다",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qNzRub2hsUU5GLWRWWGl3Z3hnOF9ULWdTUXVsTVpBLTRITTdpVWc4VGs2dFZjQ3NjVDNQSUhlYTNTVmxvOHFHUERpZVBuWl9NNXNVc2Juc2FHeTlIRzRfclhzY3JsZw?oc=5",
+      "lead_source": "데일리대구경북뉴스",
+      "count": 1,
+      "sources": [
+        "데일리대구경북뉴스"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "통일교육"
+      ],
+      "tags": [
+        "군위군",
+        "미래세대에",
+        "평화통일",
+        "공감대"
+      ]
+    },
+    {
+      "title": "김일성 생일 적은 학습지 논란…경기교육청 “통일교육 과정”",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82TW9TWGFhUW83ZFliQklMSk5yYXY4ckRtaDRlYWlBNGU5VVhycnQtaHFoUkR5VWZlbzBKQ1pXUW1UR2dnYy10RjBDdndiY1d6U2o4?oc=5",
+      "lead_source": "شبكة تواصل الإخبارية",
+      "count": 1,
+      "sources": [
+        "شبكة تواصل الإخبارية"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "통일교육"
+      ],
+      "tags": [
+        "김일성",
+        "생일",
+        "적은",
+        "학습지"
       ]
     },
     {
@@ -1079,6 +1289,48 @@
       ]
     },
     {
+      "title": "김해 이주배경 학생들, 성실한 학업 여정 ‘결실’",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JU0JTV1h3bXdqYnhIRHp6M2tUcldxeU1QaVAteFhkNVhqck1vUDZzTWt2TzV4RURSVGwtZ2dZWmlXazQ0QUdfZFAtVWlQQU5VektuTFRHOGoxbU1ITVZERU5HaUZfV2o4?oc=5",
+      "lead_source": "뉴스경남",
+      "count": 1,
+      "sources": [
+        "뉴스경남"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화 학생 교육"
+      ],
+      "tags": [
+        "김해",
+        "이주배경",
+        "학생들",
+        "성실한"
+      ]
+    },
+    {
+      "title": "나무몽골센터, 이주배경 아동·청소년 미술전시회 개최",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xdDQ3TTBPX2FYR2xOdXFKY0d5cGh0QTBpU3ZBT2c5d0dfRlNuWjgydHpkOXNja2JmWG84czRqWVRESU1HUGl6ZWVKYklleENuSTBmZEpHOXhSRVd5aVNDXw?oc=5",
+      "lead_source": "메트로신문",
+      "count": 1,
+      "sources": [
+        "메트로신문"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "이주배경 청소년"
+      ],
+      "tags": [
+        "나무몽골센터",
+        "이주배경",
+        "아동",
+        "청소년"
+      ]
+    },
+    {
       "title": "나주 인문·문학 자산 기반 차별화된 문학영재 교육모델 구축",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YT1U0Q3Z1UEJLVm9ob255a0stV3VZM1JFUzZtYUZCLVJISFppNHc5eFNCT3VEWFFFajMwV1M2aFhXSm1CM3huT193eldnbjNyMHNWd19DOVVyclo2cklCTnJDWFJIWk8tUDNSNQ?oc=5",
       "lead_source": "호남교육신문",
@@ -1100,27 +1352,6 @@
       ]
     },
     {
-      "title": "나주교육 빅뱅, 나주문학영재의 내일을 여는 소중한 동행!",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TOUlTWkdEb29RanRsVnhPT200S0ZBZjRMZmZfV2poYm9DV25IcjNDT1lRbEFDb0lSdTZXMDdfb0dtUFRTTGJ1UkhXS1NUTFRvRVJDSE1FVXVLNlZJZ2Y0Y25JZlZMVU1mZWxNdEN3WVlFZ9IBckFVX3lxTE9TOUlTWkdEb29RanRsVnhPT200S0ZBZjRMZmZfV2poYm9DV25IcjNDT1lRbEFDb0lSdTZXMDdfb0dtUFRTTGJ1UkhXS1NUTFRvRVJDSE1FVXVLNlZJZ2Y0Y25JZlZMVU1mZWxNdEN3WVlFZw?oc=5",
-      "lead_source": "엔디엔뉴스",
-      "count": 1,
-      "sources": [
-        "엔디엔뉴스"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "문학교육"
-      ],
-      "tags": [
-        "나주교육",
-        "빅뱅",
-        "나주문학영재의",
-        "내일을"
-      ]
-    },
-    {
       "title": "남구협, 탈북 청소년 구강건강 지킨다",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41WHJacnNIR0lqVVZ3YXVIcnVRVVVxbmFYTGNtQ1pNX0VHQWROQWJydnZ1Vks1REJJdlRLeTFTZDlGaE11bDd4OTJkR2VQQ2VjS0NoMERDUzZjU0xHWXRNSEJ1dGlYV2RL?oc=5",
       "lead_source": "치의신보",
@@ -1139,6 +1370,90 @@
         "탈북",
         "청소년",
         "구강건강"
+      ]
+    },
+    {
+      "title": "남양주시 “합리적 가격 유지하는 착한가격업소에 감사”",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBocFd0QlVfS2Q4N0lNUldUaFJ4WVlDSUlpa19XQ0xHYU9LX0JOZnRFanlvanBUOFZrSjFLbmVjTXlvRy1NMWo5YTBMQzNBcjE1VFYzQ1g4cVRXX0JIU3JRY2MtWDdtSVczM1FiYVhn?oc=5",
+      "lead_source": "현대일보",
+      "count": 1,
+      "sources": [
+        "현대일보"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "현대시"
+      ],
+      "tags": [
+        "남양주시",
+        "합리적",
+        "가격",
+        "유지하는"
+      ]
+    },
+    {
+      "title": "남양주시 동부보건소, 다문화·외국인 아동 건강체험스쿨 운영",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYV0lwS2RVaUFXa1hpX3pGemhqbUZEVW0xdWJ5ajRVd1RtakNWOTNPcTJiX2pXaWkyT2FDLXhORTAzZ2pwZkxPc0VlRVBQZ1A5ZG4xU01rOEIwSkNCX3dubUdwS1BpblNtS2N3?oc=5",
+      "lead_source": "한국사회복지저널",
+      "count": 1,
+      "sources": [
+        "한국사회복지저널"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "남양주시",
+        "동부보건소",
+        "다문화",
+        "외국인"
+      ]
+    },
+    {
+      "title": "남양주시, 다문화 아동 건강교육 실시로 성장 지원",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBNS2RVZ0V2MWdUTS1oeUFmSmRWMmppZkpLR0tmOTZkRlBPakIzVUNhSjYxRVgtZzlkVFpXWEtYOTRTYkU?oc=5",
+      "lead_source": "뉴스후",
+      "count": 1,
+      "sources": [
+        "뉴스후"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "남양주시",
+        "다문화",
+        "아동",
+        "건강교육"
+      ]
+    },
+    {
+      "title": "남양주시, 외국인주민 지원 우수사례 경진대회 행정안전부 장관상 수상",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tWTkyRzBOLURVZWxHTkZSbnAzeDFtLTFfNUJvMjRPVmFUTHlTVHNhV2w1NW5PQmgtVmpPWFUwdzl3emZsZFFGTnM0OFVGNVNoSjVGRUZXSVBITXM?oc=5",
+      "lead_source": "한국소통투데이",
+      "count": 1,
+      "sources": [
+        "한국소통투데이"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "이주배경 청소년"
+      ],
+      "tags": [
+        "남양주시",
+        "외국인주민",
+        "지원",
+        "우수사례"
       ]
     },
     {
@@ -1184,6 +1499,27 @@
       ]
     },
     {
+      "title": "늘어나는 이주배경청소년…동해시, ‘정착 지원’ 넘어 성장 지원으로 방향 전환",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kbmY4OGs2YTlBbXdwRkYzdjU5VkpVZG5lQ1Z6U2Jaa2IySGNtaVhtY1VhWHp5Zng2Sjgxcm53Z0k4RjN0aEFqUlVfSmxXNVZINzVwdVJCeURqaDBLQjBvYkxQQzhzSkk3ODNSOHVHQzZxQQ?oc=5",
+      "lead_source": "www.reporternside.com",
+      "count": 1,
+      "sources": [
+        "www.reporternside.com"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "이주배경 청소년"
+      ],
+      "tags": [
+        "늘어나는",
+        "이주배경청소년",
+        "동해시",
+        "정착"
+      ]
+    },
+    {
       "title": "당진 합도초, 네팔 출신 방송인 수잔 샤키야 초청 사람책 진로특강",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83OGt0cjlmNU9RTG1VVXhyUmJxM2ZfSUJxMUtoZ1dDZmhBY05sUGtKREFfaXFpRXJtbkxJMHdoeUxNRVhCMktQTExGSldPekE1ZmRBblpWYmpUZlJaUWFwbGxzaHROOFp5?oc=5",
       "lead_source": "당진신문",
@@ -1205,12 +1541,12 @@
       ]
     },
     {
-      "title": "도산십이곡(이황) 내신 문제집(20문제)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM3BSZmVEcjRGTnN0OHFkM3VtaHp0R1R0MU92WlRQdXIwaTVWZ2N3d3J4ODhOV3ZwRmMzTW53WkZjSm1sOURVV1RNalE3ODBDdEtNbnJHRVNTSFVlQW9tb2Fka09CcjBnZmlKSlRReGFteTlHdUlqb3hHbDBrVWNkYmRB?oc=5",
-      "lead_source": "네이버 프리미엄콘텐츠",
+      "title": "당진시자원봉사센터, 자원봉사자의 날 맞아 우수 봉사자·단체 표창",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FRWU1NEhkMVdGNE53N09UWlQzZjYxSERrMHRaWlBZcFB1SFRUYUpLR3JJcUF4MHNVVWVjT1RXdUd5djhwYVhfTUo0N3hUbHRrOXZUZ2Y2OWNvRDV2TlktbmtSdVBCZmVH?oc=5",
+      "lead_source": "당진신문",
       "count": 1,
       "sources": [
-        "네이버 프리미엄콘텐츠"
+        "당진신문"
       ],
       "locales": [
         "국내"
@@ -1219,10 +1555,73 @@
         "현대시"
       ],
       "tags": [
-        "도산십이곡",
-        "이황",
-        "내신",
-        "문제집"
+        "당진시자원봉사센터",
+        "자원봉사자의",
+        "맞아",
+        "우수"
+      ]
+    },
+    {
+      "title": "당진항만항운노동조합 현대제철연락소 청년회, 나눔유공 당진시장 표창",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYZTEzM0dEdWVYdEhLbTRaakF5SGdBWmswTHdRZ241X0NSaXVwNHRRTnZQb29tb19vMDExR3ZXRmhPVE9xSkd6aDVkSE1HcEQ0TldTanlQd3VZVHBtVTRvT0dwVW1laGxt?oc=5",
+      "lead_source": "당진신문",
+      "count": 1,
+      "sources": [
+        "당진신문"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "현대시"
+      ],
+      "tags": [
+        "당진항만항운노동조합",
+        "현대제철연락소",
+        "청년회",
+        "나눔유공"
+      ]
+    },
+    {
+      "title": "대구광역시교육청, ‘올해의 과학교사상’ 전국 공동 최다 4명 배출",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpa2JjSXpuSExXakVXLWFVS0pyWmw5YTh2a0hubDFlcm9MM1E3RTJOTmxSWWNEbEtfMGdyXzBrQVJIc1BnNzkxVS1hMFJfeEpW?oc=5",
+      "lead_source": "경남포스트",
+      "count": 1,
+      "sources": [
+        "경남포스트"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "대구광역시교육청",
+        "올해의",
+        "과학교사상",
+        "전국"
+      ]
+    },
+    {
+      "title": "동해시, 이주배경청소년 지원 방안 모색…가족복지포럼 개최",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVZXVHZVQxOEZuWDdwSEcteENNWGN5LWVQVWJINEpyQm9fVTk0VXQ3UXlyRHNKaG11aUExSE5Kdm5MRHJXVDUyVlM3LTFQS1JZdnBFNExXeEZxd1I5?oc=5",
+      "lead_source": "뉴스핌",
+      "count": 1,
+      "sources": [
+        "뉴스핌"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "이주배경 청소년"
+      ],
+      "tags": [
+        "동해시",
+        "이주배경청소년",
+        "지원",
+        "방안"
       ]
     },
     {
@@ -1247,12 +1646,12 @@
       ]
     },
     {
-      "title": "민주평통 경산시협의회, 미래세대 평화통일 교육에 새로운 길 열다",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90OVFRN1BTbmY0cjg4T0drTXBrNl9DZVIzbE5xT2liOVVBMWQzN2Jlb2xiRUVWVWd6cE9Ha2NBcGMtU2Q4b1NHMGdCOGQ3Sml2U2NTS0dUWUg1ZXlfaU13SFdobzlSZ0YyR0VuNEFwb2lVeXF5SDRlcXV5QmxzZw?oc=5",
-      "lead_source": "더파워",
+      "title": "민주평통 거제시협의회, 거제고서 청소년 평화·공감 토크 콘서트 개최",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxWHdST0JNbXZyQmZUZ3dwWDJzRUthT0hneTRWMHA5RGxkckxqREFVa0pCWUJwU2t0U2gweXR3aldLMERPLU1ZOVlwM09RUDVTV1JoUzR3cmJ2dGp4VGNFWEZUeVdWUDNxblZZ?oc=5",
+      "lead_source": "새거제신문",
       "count": 1,
       "sources": [
-        "더파워"
+        "새거제신문"
       ],
       "locales": [
         "국내"
@@ -1262,18 +1661,18 @@
       ],
       "tags": [
         "민주평통",
-        "경산시협의회",
-        "미래세대",
-        "평화통일"
+        "거제시협의회",
+        "거제고서",
+        "청소년"
       ]
     },
     {
-      "title": "민주평통 군위군협의회 2026년 초등학생 눈높이 평화통일교실 개최",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yeGoyQW85c1FOSFM0LU5PLWpxZ1FvRnMwVE5qRHRLeXQ3aEdzdVZiaE1xQkgxVWxJODZXMjNBaDgwTklCdnhyNkl3?oc=5",
-      "lead_source": "더뉴스코리아",
+      "title": "민주평통 안산시협의회, ‘제27기 통일대학 수료식’ 성료… 평화통일 리더 54명 배출",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxV1BRY1B5U3RhVmY1WU1FQ1ZWUGJqZklycFg1c1lPcjVBc2lBZmF3ajZjSk9yRGNiRVUzVnYxT18xdUNLZ0VzUEpJVzdBRWxvc1FQTUt5ZmR2WXF4cmVrWkFjRUh1b28?oc=5",
+      "lead_source": "경인신문",
       "count": 1,
       "sources": [
-        "더뉴스코리아"
+        "경인신문"
       ],
       "locales": [
         "국내"
@@ -1283,9 +1682,9 @@
       ],
       "tags": [
         "민주평통",
-        "군위군협의회",
-        "2026년",
-        "초등학생"
+        "안산시협의회",
+        "제27기",
+        "통일대학"
       ]
     },
     {
@@ -1310,33 +1709,33 @@
       ]
     },
     {
-      "title": "부산 다문화 청소년, 김장으로 글로벌 나눔 12년째 실천",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44RkRlRldPalkzekdodGhlZElaOExRYzZzX0NndUNKc2hPbzY0dGhaZHpWVmlTMEhLcmJmYlVNSVFpZlNtcktNcWQ0bXZzVUlvWkphTFE0dWJHbTZaQVpuYTVRU0JKYWvSAWpBVV95cUxQbFo0UlA0Wi14SmNmWkpzOGc4SVZjSWJ6VUt2MFFvcjFwWlAzMVFvNGh5MmxRTTBsVzFRdjlBVUhQRnNJUTZKVUxPUzBqbXZyWlpIbVh2SWl3eGE0WENFcUI5VkVOZXEzX3N3?oc=5",
-      "lead_source": "새한일보",
+      "title": "반도체 급락에 저가매수 베팅…현대모비스는 팔았다 [주식 초고수는 지금]",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UekRVc01XcG5KbTEtY3BuTlN0ZklHdmt5dWFjTGVkUkRJQl9vWEdCSGV1Q1UzLXZEZ0JLM0tqVDFyQ3RRaUl3MWlZZ01UWldjWWc?oc=5",
+      "lead_source": "매일경제",
       "count": 1,
       "sources": [
-        "새한일보"
+        "매일경제"
       ],
       "locales": [
         "국내"
       ],
       "keywords": [
-        "다문화교육"
+        "현대시"
       ],
       "tags": [
-        "부산",
-        "다문화",
-        "청소년",
-        "김장으로"
+        "반도체",
+        "급락에",
+        "저가매수",
+        "베팅"
       ]
     },
     {
-      "title": "분당 초교서 \"김일성 생일 적으라\"…4학년 도덕 수업 시끌",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IdUhGSzM2ZTlHbWZ1UGRLSk5lWWlGNmdjblg5bUFwdmlTRDdzcHF5dlY1TThWRDVHMldCZGdhd21rV0UxX2o2Q2FJTzVwVjNaNDBpNDJR?oc=5",
-      "lead_source": "뉴스1",
+      "title": "북한 명절 '태양절' 묻는 초4 학습지 논란⋯경기도 모든 초교 전수조사로 번졌다",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aT3Z6RkZLX19RaWM2Y25kcjJ1OUhtdjVfV1g0QmJPdHg1ZHFqX1RRWXZFTUs2NGxfQ0xQcWRhdjRIUktMeEhPbkJJS2pDUWNCTzdrcUZiLWEzQQ?oc=5",
+      "lead_source": "로톡뉴스",
       "count": 1,
       "sources": [
-        "뉴스1"
+        "로톡뉴스"
       ],
       "locales": [
         "국내"
@@ -1345,10 +1744,31 @@
         "통일교육"
       ],
       "tags": [
-        "분당",
-        "초교서",
-        "김일성",
-        "생일"
+        "북한",
+        "명절",
+        "태양절",
+        "묻는"
+      ]
+    },
+    {
+      "title": "사천시 정동면 심선자 주무관, 계간 '시로 여는 세상' 신인상",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KaWl6bkNGZ2gwelY5LVpCZkFMSXNMX0gzYlRvRHJjU1lkLXpKVy16Ty1EeW1LVFJObHFjdWdzT0pxN1VKR2tDd0hHS080VlBhbnduN0N2UkRGRW5FZVJfMGRXWHh1QTJ5Z1E?oc=5",
+      "lead_source": "뉴스사천",
+      "count": 1,
+      "sources": [
+        "뉴스사천"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "현대시"
+      ],
+      "tags": [
+        "사천시",
+        "정동면",
+        "심선자",
+        "주무관"
       ]
     },
     {
@@ -1394,6 +1814,48 @@
       ]
     },
     {
+      "title": "서산교육지원청, '2026 다문화교육 담당 교원 역량 강화 배움자리' 운영",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Rd0xUa1RreUY1NGVuZkZleGVtUy1vWjg5NjQ5ZUw0QWtReTgtODZfUFRUc29zc2JWcHY2akREZXZfRFBqR0l2TVgzQVFVdkc3UEcyR2ZfVWstRkpzeExEc2N1WUtiSE9Sa1E?oc=5",
+      "lead_source": "뉴스티앤티",
+      "count": 1,
+      "sources": [
+        "뉴스티앤티"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "서산교육지원청",
+        "다문화교육",
+        "담당",
+        "교원"
+      ]
+    },
+    {
+      "title": "서산교육지원청, '2026년 미래교육자문위원회 정기회' 개최",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kQVFvWjdDeXZRWDNBZ25XOHpseWdLNVBCR05WVkQxZ1l2ZGVBV1BzX3E2LXFvR19NMjVjWDdGb1gyOE5KMmdMUThNcDJSU1FMOExEY1FqNXFmaG56c0lIWXUyWE1rdWR1d1E?oc=5",
+      "lead_source": "뉴스티앤티",
+      "count": 1,
+      "sources": [
+        "뉴스티앤티"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "서산교육지원청",
+        "2026년",
+        "미래교육자문위원회",
+        "정기회"
+      ]
+    },
+    {
       "title": "서산교육지원청, 교원 역량 강화로 모든 학생의 성장 돕는다",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rNVBRQWlGRHRrYW1OQ1VfSGJ1aXZSY1ZYUFU5YVFNLU13OTNCQjZoRWxNaDdydmlPcF9KYnRVUEJxQTBvWGdTMjhGQ0xOOS1SR00zNGtQdUpmTUFNWEVucXQxeVdyZmtGZHdjZg?oc=5",
       "lead_source": "중도일보",
@@ -1412,27 +1874,6 @@
         "교원",
         "역량",
         "강화로"
-      ]
-    },
-    {
-      "title": "서울 찾은 외국인 관광객 10개월 만에 1480만 명…역대 최대",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sZzFZMFQ3d0NXY0h2eGhoMkNCejV3UjdlVS1LdTZnNzJMVDFUaXZjWUNvY2NjVEhjRlhDV1hrc1pDa1oyZm5ITUNrUzRERXBKUjVxY040LUJlY3NhSHF3bWtOeXlBQQ?oc=5",
-      "lead_source": "www.seou1.com",
-      "count": 1,
-      "sources": [
-        "www.seou1.com"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "상호문화교육"
-      ],
-      "tags": [
-        "서울",
-        "찾은",
-        "외국인",
-        "관광객"
       ]
     },
     {
@@ -1457,33 +1898,33 @@
       ]
     },
     {
-      "title": "세종시, 국비 1조8438억 ‘역대 최대’… 행정수도 완성 속도 낸다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0dmZfX20xYXBZbE55aGgxM2xpd1c4SUtjNkJGNi1faEhqWE5HTXJlZWNGN1htTExwUGhDT1kxZmRFbWJPQjNaV2FDQmFpTzdhejJZVFVkQ18yNXlndmN3VUhPUVJTOWVIM0xF?oc=5",
-      "lead_source": "현대경제",
+      "title": "세종시의회 교안위, 교육청 행정의 ‘실효성’을 묻다",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1naHFHODVDdm9qNW5ZN2k0RGJWR08xX1UxYzlQcWk0bk04QVJjRXhkSTU4VTZZVlJYUGZzNHllWURvTURaVEp0ZElndmZ4blBxVlVWakhIMERsbTkyNWpqdG1xanF0QWtaa2NTVQ?oc=5",
+      "lead_source": "충청뉴스",
       "count": 1,
       "sources": [
-        "현대경제"
+        "충청뉴스"
       ],
       "locales": [
         "국내"
       ],
       "keywords": [
-        "현대시"
+        "다문화 학생 교육"
       ],
       "tags": [
-        "세종시",
-        "국비",
-        "1조8438억",
-        "역대"
+        "세종시의회",
+        "교안위",
+        "교육청",
+        "행정의"
       ]
     },
     {
-      "title": "세종시의회 교육안전위원회, 2026년 행정사무감사 조치 결과 청취",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjSDlIbThEdnlrN0o4cTdCOGJYMWp6SVBFWTl4UTd3dEEzU1E5eHkyaUxHRkFxNml1cFpBYkIyc0RKaFRvX0RjZ2VYNzFpbWk1bkJBc3dwRnF5dTV1WTZyc3ZNTDkwckZ4OGdDcW9vblcwNkY5ZkE?oc=5",
-      "lead_source": "굿뉴스365",
+      "title": "세종시의회 교육안전위원회, 행정사무감사 조치 결과 점검…책임행정 강조",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ScGZ2WkgtcXlsTEtUeWR2RUtreC1wU1EwTW5NXzBlUGdiY19QeEwwUlMta21YaGdETVVmVHVOZWstZHhFanc?oc=5",
+      "lead_source": "뉴스충청인",
       "count": 1,
       "sources": [
-        "굿뉴스365"
+        "뉴스충청인"
       ],
       "locales": [
         "국내"
@@ -1494,29 +1935,8 @@
       "tags": [
         "세종시의회",
         "교육안전위원회",
-        "2026년",
-        "행정사무감사"
-      ]
-    },
-    {
-      "title": "수원특례시, '2026 대한민국 국토대전' 경관행정 부문 건축공간연구원장상",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Fc2taN2RUUmVaaWdSTnZsQ1FmSDJ5ZGMtMXdydzcybHBOOGxNaFpkOTVfNF81dVRoQzFzU05ER0Rzdi1aQXFXLVpJVjR0WTlKaFdVbjNXMDVLUQ?oc=5",
-      "lead_source": "한국현대미술신문",
-      "count": 1,
-      "sources": [
-        "한국현대미술신문"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "현대시"
-      ],
-      "tags": [
-        "수원특례시",
-        "대한민국",
-        "국토대전",
-        "경관행정"
+        "행정사무감사",
+        "조치"
       ]
     },
     {
@@ -1541,6 +1961,27 @@
       ]
     },
     {
+      "title": "시의료원, 발달장애 학생 ‘건강검진 진료체험’ 운영",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GQ3dUc290bTB2Tnl1SzZWTnhIcjNqZzM1WWdRVTFPcVNrT0twdE5lS0pxUDZSanV3blhUSFU0Q0htRW51S05idjZ6WnB6WEhISXVWNS13X29XSE1vZjZhejNYYjdVREVJQV9HaUlB?oc=5",
+      "lead_source": "현대일보",
+      "count": 1,
+      "sources": [
+        "현대일보"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "현대시"
+      ],
+      "tags": [
+        "시의료원",
+        "발달장애",
+        "학생",
+        "건강검진"
+      ]
+    },
+    {
       "title": "신상진 시장, 분당 초등교 북한 기념일 학습지 비판…교육청 “사상교육 아냐”",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvOG5jcDM5enpmRWt6MGtYaHJBZjdLb3RtZVBFdmk5Q1VpWWZ2X08tWTZLRUx6UnNLRTlpQU1xOG5UcmZYaEw3a1BLWHFDRFZXdXhUSVJiQmVBRGc2LUViUkdCY2Z0VU9idms2WGtXanc?oc=5",
       "lead_source": "인천일보",
@@ -1559,27 +2000,6 @@
         "시장",
         "분당",
         "초등교"
-      ]
-    },
-    {
-      "title": "신한은행, AI디지털배움터와 '신한 학이재 AI 이음 페스티벌' 개최",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JQmJfdXJNSEUzWlQ2UXB1djRyQmpzVWdPdnBENlRjdkVjam5hWGx5TExhcmhXM2dUdERUS2UyelgtTklyMUQ4bDBiUHQ1VDd0dXJWWGhyUXNEWWlrdjNlLVlVbVZJZw?oc=5",
-      "lead_source": "www.seou1.com",
-      "count": 1,
-      "sources": [
-        "www.seou1.com"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "상호문화교육"
-      ],
-      "tags": [
-        "신한은행",
-        "ai디지털배움터와",
-        "신한",
-        "학이재"
       ]
     },
     {
@@ -1646,27 +2066,6 @@
       ]
     },
     {
-      "title": "알마티는 수송난, 베트남은 통합 단지…현대로템이 마주한 두 시장의 명암",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnB3c2paaG1lTzhDYzZsczVkNnFoTFhRQ1RfOVB2Yy1QS0ViaHBmVXh2YXR2Qm1qRTZJN2RPSVJ5elpleUd2dGFPT1R0TVNUaGVLVTBHOTZDZHJUNU5oWWdEUnB0Z21KWmVNOXRiWm13UmZIaXlId0U5eXk3Mm9jMlhQcEh1YjV3?oc=5",
-      "lead_source": "글로벌이코노믹",
-      "count": 1,
-      "sources": [
-        "글로벌이코노믹"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "현대시"
-      ],
-      "tags": [
-        "알마티는",
-        "수송난",
-        "베트남은",
-        "통합"
-      ]
-    },
-    {
       "title": "언어 장벽 넘어 지역 품으로···김해 이주배경 학생 14명 ‘새 출발’",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yeFRUbzZkM1lEWDRxWEpmbVVvTUFqanZDVWNQVEdLLTRoSks0akJkaDFNNjZKUTRLdE1GMmdtbUlDS3hmZGdwd2xrcy1iakdlMlhqZ1dmX0hsdUhRRmJ5NXRiZzRlMklYYU14UFpxVFN2RGZSM0FTLQ?oc=5",
       "lead_source": "부산일보",
@@ -1678,34 +2077,13 @@
         "국내"
       ],
       "keywords": [
-        "이주배경 청소년"
+        "다문화 학생 교육"
       ],
       "tags": [
         "언어",
         "장벽",
         "넘어",
         "지역"
-      ]
-    },
-    {
-      "title": "연극 '소설의 목적' 작가 고영범 \"목적은 자기다움 찾기 위한것\"",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UWDB5OTVteVA0ZDkyNEZvbWNUdlVzWk4yUFBpZDBZLUREM1h4QnBJMFFULXhmaGl2ZUVkWi1UMEVWT1ptZ21Ob013LWYzNDgydF9SeE9DbjU4SWVoRHl6btIBYEFVX3lxTE5UWDB5OTVteVA0ZDkyNEZvbWNUdlVzWk4yUFBpZDBZLUREM1h4QnBJMFFULXhmaGl2ZUVkWi1UMEVWT1ptZ21Ob013LWYzNDgydF9SeE9DbjU4SWVoRHl6bg?oc=5",
-      "lead_source": "연합뉴스",
-      "count": 1,
-      "sources": [
-        "연합뉴스"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "문학교육"
-      ],
-      "tags": [
-        "연극",
-        "소설의",
-        "목적",
-        "작가"
       ]
     },
     {
@@ -1730,12 +2108,138 @@
       ]
     },
     {
-      "title": "옥천문화예술회관 12월 연극 현대무용극 잇달아 선보인다",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sNEUxWGdLanRHYnRSU3g4RkVyR3FTTkJHQ0YwV3FfNGhYdHZOS0kzMUluZ0FmV0RDeTV4MEg0Y0c1b21KRERrNmlqSDVjbGdsTmZaaXI1dVotaFpsZUJQdjVRNm9ZMXp4a3ZFVjh0Q09vZTjSAXNBVV95cUxNbDRFMVhnS2p0R2J0UlN4OEZFckdxU05CR0NGMFdxXzRoWHR2TktJMzFJbmdBZldEQ3k1eDBINGNHNW9tSkREazZpakg1Y2xnbE5mWmlyNXVaLWhabGVCUHY1UTZvWTF6eGt2RVY4dENPb2U4?oc=5",
-      "lead_source": "대전일보",
+      "title": "영등포구, 체납액 3억 징수…한계 상황 내몰린 4가구 도와",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0ybDhmbldkMjFBc1liMXlkbXZZWTFpbVNDSWw3RXZOTGFKTVhrZnNvd2taUTRvQmpBbnh4cWFtVi1CYUt1N2REd0VXOTkya3lOQ1JueGZNN1lEQlBQV2lHSnoxT29WZw?oc=5",
+      "lead_source": "www.seou1.com",
       "count": 1,
       "sources": [
-        "대전일보"
+        "www.seou1.com"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "상호문화교육"
+      ],
+      "tags": [
+        "영등포구",
+        "체납액",
+        "3억",
+        "징수"
+      ]
+    },
+    {
+      "title": "영천교육지원청, 언어를 넘어 한국문화로 마음을 잇다",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NUlZMamt6R1ZLVmxyMXBwRjJsRzZFUGZkZV8zanBNeE0wQzJlRjhyQWthcVV5T2NrQUJPX1FHTlJUSDNTekxRTEhWX1ZGZGNHM2tzSFdYQnI?oc=5",
+      "lead_source": "신경북뉴스",
+      "count": 1,
+      "sources": [
+        "신경북뉴스"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화 학생 교육"
+      ],
+      "tags": [
+        "영천교육지원청",
+        "언어를",
+        "넘어",
+        "한국문화로"
+      ]
+    },
+    {
+      "title": "영천교육지원청, 학교 현장의 목소리로 2027년 미래를 설계한다",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02bnNVY0w3QTc1ZjVLV3ZEV0VuYml6ZDFkZnFrN3MxT0NxRUFYaDN1REZjZERIQXJVbDYwSzdWSkFnMlFQWERuaEJ5VGRnOElnZXpnWXBHclRrZU91YjB0QWl5Z2w1UEVfUHdSVjlwcXFXbS1hdEFCYlIzSmh3Zw?oc=5",
+      "lead_source": "경북뉴스",
+      "count": 1,
+      "sources": [
+        "경북뉴스"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화 학생 교육"
+      ],
+      "tags": [
+        "영천교육지원청",
+        "학교",
+        "현장의",
+        "목소리로"
+      ]
+    },
+    {
+      "title": "오석진 대전광역시교육청 교육감, 대전 아이들의 미래... 흔들림 없이 지켜가겠습니다",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wVnR1Mkhjb2xVSFZGWDByYW1XWDBhT0xibXJPUTZFMnhaNV9EMG5HRVMtcUZzRnp4R093ZHhyWFB6bm1wdDdLOU1ha0pxS1dJaUJkd2NkYnhNdUdpQ0lZS201eGU5c0F0eEE?oc=5",
+      "lead_source": "의정일보",
+      "count": 1,
+      "sources": [
+        "의정일보"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화 학생 교육"
+      ],
+      "tags": [
+        "오석진",
+        "대전광역시교육청",
+        "교육감",
+        "대전"
+      ]
+    },
+    {
+      "title": "이민식 씨 가족, 다문화가족과 취약계층 위한 백미 400포 기탁",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GS2R2NUZkUDZQSV9EcWp0ZFN2anZBQURaRll0MTFtelNsUGNRRmN4LWU0bHduNTZ6ekJ5OHM5Q3plc3ItSmVCRHFDM2RPb2VoaTZHWFFWSjdlY2ZfRmEyLWdBYUctNHZoRWxaQm1sOTZCZ3J1bU5VTHBHWQ?oc=5",
+      "lead_source": "아산뉴스",
+      "count": 1,
+      "sources": [
+        "아산뉴스"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "이민식",
+        "가족",
+        "다문화가족과",
+        "취약계층"
+      ]
+    },
+    {
+      "title": "이병도 충남교육감 “교육엔 좌우가 없다… 교권 보호가 곧 아이들 학습권 지키는 길”",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xdWN6WUd3WkhrRndiWERWdUNMaDZEdjB2RXBQUFdoaU1SMHVTOEkxeGNJZnZIR3RfN2JMZDMzTnQ2eF9BWmFpdlVzNER1VVR4R21GYXM1TWQ3S0RKQVhFdzdmbw?oc=5",
+      "lead_source": "대한민국교육신문",
+      "count": 1,
+      "sources": [
+        "대한민국교육신문"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화 학생 교육"
+      ],
+      "tags": [
+        "이병도",
+        "충남교육감",
+        "교육엔",
+        "좌우가"
+      ]
+    },
+    {
+      "title": "인천 대기환경 개선 협력",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yUE9rTjF4bjdoLUw5SThjRW1aUzNPeU4tdWktYVRpN2R0QmVtR2pVNTZmMTBuRW5XNlU2b0R6MU9rUkhzZHdkOThYQTFtUDUyZFNET0JLazM4RTlmUUdYZ0Zia0pya28wamo3ZlN3?oc=5",
+      "lead_source": "현대일보",
+      "count": 1,
+      "sources": [
+        "현대일보"
       ],
       "locales": [
         "국내"
@@ -1744,15 +2248,57 @@
         "현대시"
       ],
       "tags": [
-        "옥천문화예술회관",
-        "12월",
-        "연극",
-        "현대무용극"
+        "인천",
+        "대기환경",
+        "개선",
+        "협력"
       ]
     },
     {
-      "title": "이주배경청년 정책 방향 논의…8일 국회도서관서 포럼",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFTVdRMGZKVmlRM1NOVFhiQlItdHdWaXdIT3JBVVMydm5iVVBva2ROR0g3SGtQRmRoN1hMM183YWxKT2JvVFVObmxuTTVKMzFjNEU0RVBja3Y0djVrME91dtIBYEFVX3lxTFBFTVdRMGZKVmlRM1NOVFhiQlItdHdWaXdIT3JBVVMydm5iVVBva2ROR0g3SGtQRmRoN1hMM183YWxKT2JvVFVObmxuTTVKMzFjNEU0RVBja3Y0djVrME91dg?oc=5",
+      "title": "인천광역시교육청동아시아국제교육원, 교직원 마음챙김 영어책 독서연수 운영",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IdFEybXdZdTVpdDRleldZYjhuUmszdUZUSmd2dDVGUTFMNXNIa25pU09VQlFublJjWXN4cVhTQUZHbmpITUFtdUt3endLSzI3ZklUdlI2LW5wek5Ec3ltSERGZXdFV1IwTXQ0SmR3?oc=5",
+      "lead_source": "세정포커스",
+      "count": 1,
+      "sources": [
+        "세정포커스"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화 학생 교육"
+      ],
+      "tags": [
+        "인천광역시교육청동아시아국제교육원",
+        "교직원",
+        "마음챙김",
+        "영어책"
+      ]
+    },
+    {
+      "title": "인천대학교, 글로벌 희망완성 프로젝트 성료...재외동포·다문화가족 1,653명에 교육·문화체험 지원",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QWkpka0FvVGc3NUlHRDBsZE9XVGdQZnhKOW9UX1E4M0lZS0VXemVtdnNYQWZPRlFHTjBuSU81bVc1cWc5R3FZTTl6bEFjOTJ4RUFyUE1BRTVlLUJhb0dQQ0lUUnNXNFpo?oc=5",
+      "lead_source": "경인매일",
+      "count": 1,
+      "sources": [
+        "경인매일"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "인천대학교",
+        "글로벌",
+        "희망완성",
+        "프로젝트"
+      ]
+    },
+    {
+      "title": "임실군, 다자녀·저소득층가정 초·중학생에 학원비 지원",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wUU92U051V0x0Yml3ejBIUHVPZm1zQkFCeDlhbkJxNm1zNjVyVEtTMERaZk16aUNaQjFOUDdGSUtuMmRfRG9WTkE3cEdhUUZ1OTZvbFhwSWJzNDhMenVlatIBYEFVX3lxTE5wUU92U051V0x0Yml3ejBIUHVPZm1zQkFCeDlhbkJxNm1zNjVyVEtTMERaZk16aUNaQjFOUDdGSUtuMmRfRG9WTkE3cEdhUUZ1OTZvbFhwSWJzNDhMenVlag?oc=5",
       "lead_source": "연합뉴스",
       "count": 1,
       "sources": [
@@ -1762,22 +2308,43 @@
         "국내"
       ],
       "keywords": [
-        "이주배경 청소년"
+        "다문화교육"
       ],
       "tags": [
-        "이주배경청년",
-        "정책",
-        "방향",
-        "논의"
+        "임실군",
+        "다자녀",
+        "저소득층가정",
+        "중학생에"
       ]
     },
     {
-      "title": "이주배경학생 교육 확대…교원·수업시수 확보 관건",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sUl93R2tkeXhBYnh1cEp5ckpCZ29xNGFUREZKRENWd290TXBNQXFxc1F3blo5UmpUc3dQdGhKRExpNGM0LUNRMzZpdWNGYkdxcHZ5QS12bDN5emc5c3I0?oc=5",
-      "lead_source": "한국교육신문",
+      "title": "임실군, 초·중학생 학원비 월 최대 15만원 지원…172명 선발",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlazBrVDNlM2JDVFVfTEN4NjVyMVQtREVpLVI1ZXcwTjF3bHdsRkZSM1M2UGtxaGRxc3lOMWtHZGhRcEg1QXZ6aHlhb2VqaFc3S3NQcnhwMHRzaXU0dkNyZ3JoYUZjNmZlR2hOSktEN0FBemstMDRxdmJHSE4?oc=5",
+      "lead_source": "www.thepowernews.co.kr",
       "count": 1,
       "sources": [
-        "한국교육신문"
+        "www.thepowernews.co.kr"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화 학생 교육"
+      ],
+      "tags": [
+        "임실군",
+        "중학생",
+        "학원비",
+        "최대"
+      ]
+    },
+    {
+      "title": "재외동포청 2027년 예산 1,542억 원 확정…행정사법인 정도, 재외동포·이민다문화 지원 활동 강화",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kanJzbEpBNGpJVE1wdnU5d3RYY2JrQlR5TEgzSXMxQWdacWoxY0Z4TXd2VUVwS0xFU0NKQ19mWnJaZmFBZVhUYXpQSHljUzU5V3FSaUk1cmFNaHUxd2FKVU1DcENPdC1MeHZvTA?oc=5",
+      "lead_source": "영종뉴스",
+      "count": 1,
+      "sources": [
+        "영종뉴스"
       ],
       "locales": [
         "국내"
@@ -1786,145 +2353,19 @@
         "다문화교육"
       ],
       "tags": [
-        "이주배경학생",
-        "교육",
-        "확대",
-        "교원"
+        "재외동포청",
+        "2027년",
+        "예산",
+        "542억"
       ]
     },
     {
-      "title": "이주배경학생 다문화 교육 지원 토론회 개최",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDLW50Y0hPbWpROXhEY3dyYllpYmJPRkhwZGlScUttdjNlaFYwakxGNFRkbXdsZGNsMUtIWkwwSHlFeTktamotMFNLa2VHcG5ldF9XUw?oc=5",
-      "lead_source": "부산경남대표방송 KNN 뉴스",
+      "title": "전북현대, 인천과 최종전 격돌…승리로 시즌 피날레 노린다",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkbGt4SFUwU1BFYUVTMENhUXFsNWJVZk1WcWVrcTFuOEx0TzUzOUk4cnFJM3dlZTVjX3FOekRfXzdXNVNzVWJFczNQNEV1UWsxazFmRVhLYV92VkFFQjNXNkd2LXNhZ1Zv?oc=5",
+      "lead_source": "투데이안",
       "count": 1,
       "sources": [
-        "부산경남대표방송 KNN 뉴스"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "다문화교육"
-      ],
-      "tags": [
-        "이주배경학생",
-        "다문화",
-        "교육",
-        "지원"
-      ]
-    },
-    {
-      "title": "이주배경학생 비율 전국 1위 충남…\"한국어부터 정착까지\"",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TcVdHMDhkWmI1T3pDcHY0aWt6Si1IUlplNWRkWEg1Rk1CWllFSGFFR0lyaWZmU2hQSkdyc1BmX1JvS1JQUTR6S1Bra29nQW45aVdLbVpjbWs1bEZoTlhkNVpLSUo2VkU5NFh6UTJoU2E4Zw?oc=5",
-      "lead_source": "LG헬로비전",
-      "count": 1,
-      "sources": [
-        "LG헬로비전"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "다문화교육"
-      ],
-      "tags": [
-        "이주배경학생",
-        "비율",
-        "전국",
-        "1위"
-      ]
-    },
-    {
-      "title": "인천대, 재외동포·다문화가족과 동행…1653명 참여",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51UVdrRHJGWldlZzdKX2Z1bHlFTXZVWFh4RjUwcElQbTZNRlNyTTkzeEExZ3pweVhXeGJEbHBfMTg0NHlEOWZXZTlLR3g5VUhPdUEyQnNvM3lUOUhGeFdRSFJDQmlBdXFS?oc=5",
-      "lead_source": "일간경기",
-      "count": 1,
-      "sources": [
-        "일간경기"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "다문화교육"
-      ],
-      "tags": [
-        "인천대",
-        "재외동포",
-        "다문화가족과",
-        "동행"
-      ]
-    },
-    {
-      "title": "인천시, 몽골 심장병 환아 4명 수술 마쳐…아시아권 의료지원 이어가",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBc2xjVHZ6Mjc4cS1FX3B0cHF3RXduNFZyNlAzcjh6Y0szMG9wOG84cDE3UXROMkx3bURaZUE1UTFKaE5sYTM1NjVXemczOWlxNWpBc3ZYRlAwaGFhcmFpRFFsYzB0QQ?oc=5",
-      "lead_source": "www.seou1.com",
-      "count": 1,
-      "sources": [
-        "www.seou1.com"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "상호문화교육"
-      ],
-      "tags": [
-        "인천시",
-        "몽골",
-        "심장병",
-        "환아"
-      ]
-    },
-    {
-      "title": "재외공관장ㆍ경제계 한자리에…수출 1조 달러 이어갈 '새 시장' 찾는다",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qcDN6VFVROVJ5NjJSS3o0TV9ScGtsLS1WYm9mV0NwVDdBZW9QZ200NnFER2hpM0dMaGZzOWsxVHg4NHp0Vm03UURrQUNacTVpa0N5aXFaclN6QUZobU1pcXhuRWxYdw?oc=5",
-      "lead_source": "www.seou1.com",
-      "count": 1,
-      "sources": [
-        "www.seou1.com"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "상호문화교육"
-      ],
-      "tags": [
-        "재외공관장ㆍ경제계",
-        "한자리에",
-        "수출",
-        "1조"
-      ]
-    },
-    {
-      "title": "적응에서 공존으로… 충남 다문화교육 패러다임 전환",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rMWtMTm15bU1nd0Fpd2c5Q3hqc0ZDVFdtS3AzcVMtOFhpNWtVQTctWDE2ZHVQajMyc0RtU0VJVW4teHp0MllvU214T2lHQjhQS1RlN0tFMHpWUElIZnIybWxZM01zblBFQnB5TA?oc=5",
-      "lead_source": "충청도민일보",
-      "count": 1,
-      "sources": [
-        "충청도민일보"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "다문화교육"
-      ],
-      "tags": [
-        "적응에서",
-        "공존으로",
-        "충남",
-        "다문화교육"
-      ]
-    },
-    {
-      "title": "전북 현대 대 감바 오사카 (1-0) 경기 결과·하이라이트·골 기록 (AFC 챔피언스리그 엘리트) | All Football",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pTlNNSTVTTFpNSVFjbTlZUnVldExaek44cDFfMWJVcllTSG13cG42SjNwdjU3LXdXMXhpOFNjeVI1dEg5OU1fRFM5VDNEcEJV?oc=5",
-      "lead_source": "懂球帝",
-      "count": 1,
-      "sources": [
-        "懂球帝"
+        "투데이안"
       ],
       "locales": [
         "국내"
@@ -1933,61 +2374,19 @@
         "현대시"
       ],
       "tags": [
-        "전북",
-        "현대",
-        "감바",
-        "오사카"
+        "전북현대",
+        "인천과",
+        "최종전",
+        "격돌"
       ]
     },
     {
-      "title": "제주 황문희 첫 시집 ‘구름 한 점 없으면 맑은 날씨인가요’",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wZkFRVjd4VDhmNGgtVVlaQ1ptOVhEcjFfWWpBZ3FMeGNxemdSMV80QWdqU1VPYk5QWk01UkpjODVISVNYU1ZQX2dRTUgxQ19zZ29sNEZfSXAyTnpGZVhqUUpVcU01azVFaUhv?oc=5",
-      "lead_source": "제주의소리",
+      "title": "접경지역 17개 시·군, 평화경제권으로 묶는다",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JRVFNOVNrYTZTUkx2cnducG41b1k1TG5KTzdzaXhPRi0wWU5uQ1ZkZ2l0ZHpiSWM5Qi04d1hWX0c4aUF2NlVlQUtPbEgzeFlNZ3dBYWdQbUxaOGh6LXd1UlQ3SGhsbkxzLVJGSmRB?oc=5",
+      "lead_source": "현대일보",
       "count": 1,
       "sources": [
-        "제주의소리"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "문학교육"
-      ],
-      "tags": [
-        "제주",
-        "황문희",
-        "시집",
-        "구름"
-      ]
-    },
-    {
-      "title": "종로구, 연말 어린이 공연·전시",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ja0wxRmVvX0doR29qaVNpMzVTTzZsRFlBLW5FR2FCQ0hqUXc0V3JNd1cwa1NYYkJvQThzTWVReW9qNk8xZ01xSDRtYjZUUmFWTFJoQURBRTZOOHl5a2ZSSFFQMHZ2UQ?oc=5",
-      "lead_source": "www.seou1.com",
-      "count": 1,
-      "sources": [
-        "www.seou1.com"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "상호문화교육"
-      ],
-      "tags": [
-        "종로구",
-        "연말",
-        "어린이",
-        "공연"
-      ]
-    },
-    {
-      "title": "중견·신진 작곡가 7인의 음악적 실험…21세기현대음악연구회 정기연주회",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHUkp6NzE1eGJNN1JDcUUwa3lsSUZ1azhrd2FLYjdzUWdsRHNBUEVGVDJtX1BVSGU2MWZsU19CWENiVjJ0RmVBakt1MW5EbUxDQWZnbGgtWVVaZzdYVVV0S0F3?oc=5",
-      "lead_source": "매일신문",
-      "count": 1,
-      "sources": [
-        "매일신문"
+        "현대일보"
       ],
       "locales": [
         "국내"
@@ -1996,10 +2395,31 @@
         "현대시"
       ],
       "tags": [
-        "중견",
-        "신진",
-        "작곡가",
-        "7인의"
+        "접경지역",
+        "17개",
+        "평화경제권으로",
+        "묶는다"
+      ]
+    },
+    {
+      "title": "제주대학교병원 의생명연구원, 다문화가정 건강 연구·지원 확대",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Temw5TW9wS2FmdjU1TW9tS2xRNWtPWUdIYW1yR3lpclpSd0lvU2V2MlJSSzEzQXVaYnVvMVRnTzVRRmVRUW05NlgzT0szMm1hLTFUR29vaE5CZEpMeUNkV3czQ1o5ZGZkdVBz?oc=5",
+      "lead_source": "일간제주",
+      "count": 1,
+      "sources": [
+        "일간제주"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "다문화교육"
+      ],
+      "tags": [
+        "제주대학교병원",
+        "의생명연구원",
+        "다문화가정",
+        "건강"
       ]
     },
     {
@@ -2024,24 +2444,24 @@
       ]
     },
     {
-      "title": "창원한마음병원·천종호 판사, 5년째 보호 청소년 위한 ‘치유의 송년의 밤’",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uVy05bnI1RGNpY21CUlBiMVNxWDlfeDU3enc0azRBMmNHaUlZU1BvbXBlLWN1cVpHSFA5RXBMLXJBdDRMVXBMeVpVQTlfOXB5bkJ1U2RrcUVGemNvX0d2dlRKUWxRSy1MRGxtTVpB?oc=5",
-      "lead_source": "메드월드뉴스",
+      "title": "진주교육지원청, 지역학생맞춤통합지원위원회 하반기 정기협의회 개최",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIZjJsV2VTbld0bENUNzYwZzRsX2FIdHl2T0t6ak1TNDExTWp5S2oyV3JlbzFESVNISFNZZHJ5N0g0RU9RUTNVUzdpMG9Hd3B0?oc=5",
+      "lead_source": "경남포스트",
       "count": 1,
       "sources": [
-        "메드월드뉴스"
+        "경남포스트"
       ],
       "locales": [
         "국내"
       ],
       "keywords": [
-        "북한이탈청소년"
+        "다문화 학생 교육"
       ],
       "tags": [
-        "창원한마음병원",
-        "천종호",
-        "판사",
-        "5년째"
+        "진주교육지원청",
+        "지역학생맞춤통합지원위원회",
+        "하반기",
+        "정기협의회"
       ]
     },
     {
@@ -2087,111 +2507,6 @@
       ]
     },
     {
-      "title": "초등생에 `김일성·김정일 생일은 언제?`…분당 모 초교 `발칵`",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwNGFCM0hqRUdIV3c0LVN1SHVIelF5YWpEZVlLMU1aYnlwMkxZZjhZQkd2Q0xwb1UzQzJnZ2ViMjRGODdINkVZR0I0MFVIa1lvTjNwajgtOU84YV9scGtLV3ZyUmszMEFsRVNlM3FLazI3RUowOS1Z?oc=5",
-      "lead_source": "부산일보",
-      "count": 1,
-      "sources": [
-        "부산일보"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "통일교육"
-      ],
-      "tags": [
-        "초등생에",
-        "김일성",
-        "김정일",
-        "생일은"
-      ]
-    },
-    {
-      "title": "충남 이주배경학생 7년 새 59.8% 증가…천안·아산에 절반 집중 > 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ucXQtT2pYOUxjbl9kYW9Oc0prM2JWSFdrU0FkTjhtUUd1blVVaWdnamdHR2RMTTIwOG9yVGxMUnN1LXM?oc=5",
-      "lead_source": "천안신문",
-      "count": 1,
-      "sources": [
-        "천안신문"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "다문화교육"
-      ],
-      "tags": [
-        "충남",
-        "이주배경학생",
-        "7년",
-        "증가"
-      ]
-    },
-    {
-      "title": "충남교육청, ‘공존의 다문화교육’으로 전환…1만4455명 이주배경학생 함께 키운다",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12bFdOYUJUQ0hnZXFPWm41X0tSNjVUTUhzblJaUnhZaTJRNHdtaVctaDdFcWM1emNSdU9Jdi1mTzBOR3NJaUttVVplUTZnczhRcnJ6Y2FGUFc2V1gzanU2OHg1VWZRY243M3hRdWpVRUtuaS1zaVpCaWlsMA?oc=5",
-      "lead_source": "아산뉴스",
-      "count": 1,
-      "sources": [
-        "아산뉴스"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "다문화교육"
-      ],
-      "tags": [
-        "충남교육청",
-        "공존의",
-        "다문화교육",
-        "전환"
-      ]
-    },
-    {
-      "title": "충남교육청, 이주배경학생 7년 새 60% 증가 다문화교육 강화",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JejZfc1VNZjExbjk0NnI2Z1d0WUdQY29RbmU0R1REVzNzeUcwbUdRU0haNmVEcGVES0lIQndwM1B4OW9vUVd3Z1E0Qk82UjN2Z2dJZ0Z3cEtRWEZlWjdmRDZR?oc=5",
-      "lead_source": "티제이비",
-      "count": 1,
-      "sources": [
-        "티제이비"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "다문화교육"
-      ],
-      "tags": [
-        "충남교육청",
-        "이주배경학생",
-        "7년",
-        "증가"
-      ]
-    },
-    {
-      "title": "충남교육청, 장애인평생교육법 시행 대비 학력 인정 체계 구축",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vU2ZEVHZvd1d3UEwzVjBvY3J4VC1rM2tmajU1cWJmaEJaRjQyYzdDZHFNcHRWVUk5TWUwel9ybktoaXJSYS1UbWdZN2VON1Q2V1JhcG1SYlZLcHRLQXNvQm1CUW1RaHZaSVE?oc=5",
-      "lead_source": "뉴스티앤티",
-      "count": 1,
-      "sources": [
-        "뉴스티앤티"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "상호문화교육"
-      ],
-      "tags": [
-        "충남교육청",
-        "장애인평생교육법",
-        "시행",
-        "대비"
-      ]
-    },
-    {
       "title": "충남도, 청소년 디지털 인권 실태조사 마무리…예방·대응·회복 체계 만든다",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaQm0yS2dIcWZtT2w5QmxhVWhlQklfU0ZkRDhrLXVqZWZVRF90b1dHbzVZM3hTbC1hQk8tZnNjd0pVbDdVY2tpS2lVTHRxRlFHd0FIbjVaaUVSU3JJeVlIZlc2ODkxR0FObWtfbk81NTFTaEpP?oc=5",
       "lead_source": "아시아뉴스통신",
@@ -2234,12 +2549,12 @@
       ]
     },
     {
-      "title": "충남도의회 교육위, 교육지원청 예산 심사",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fc3QtZGJLY3Q2WXE0UUVub2l3OE51akU5VHgxU2N2Nks5QnRHZm5wOHhaaUh4empvSWxPN3BRYjdfSFhIelZudXg5SEdsUm5TT2lUX2JYODBXSHp5cmxmSUZNRG0?oc=5",
-      "lead_source": "서울경제TV",
+      "title": "충북교육청, 청소년단체 활동 우수학생 문화체험 운영 외 (12월4일 종합)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5odjFtZXNlZDR2bGVINkViLVh3R2lSMDVLZXRJakVoYVFsT2dwdEo1TVBOMkEyRU9EY3daS0g0TXd2bzZjM3FOQ3ZzYXlMZlBNXzYxeEdKQzc3b3NUNVZfNVpR?oc=5",
+      "lead_source": "충북데일리",
       "count": 1,
       "sources": [
-        "서울경제TV"
+        "충북데일리"
       ],
       "locales": [
         "국내"
@@ -2248,19 +2563,19 @@
         "다문화교육"
       ],
       "tags": [
-        "충남도의회",
-        "교육위",
-        "교육지원청",
-        "예산"
+        "충북교육청",
+        "청소년단체",
+        "활동",
+        "우수학생"
       ]
     },
     {
-      "title": "충남도의회, 지자체 전입금 감소에 교육사업 위축 우려",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15R09GbUlYLWRvX002MFRXS3VMMkdGTjZ2REpvN2lvNERnWlRzNjdJVHNiVnV4NTgtQTB6TEItQzhJbGpoS3Q2Z1RHc3cwLWVDRVNUQjE0b2g0WTNqM25GbUloR1dDZFoyZXo0UFJmQU9xTjZ5RG9F0gF3QVVfeXFMTXlHT0ZtSVgtZG9fTTYwVFdLdUwyR0ZONnZESm83aW80RGdaVHM2N0lUc2JWdXg1OC1BMHpMQi1DOElsamhLdDZnVEdzdzAtZUNFU1RCMTRvaDRZM2ozbkZtSWhHV0NkWjJlejRQUmZBT3FONnlEb0U?oc=5",
-      "lead_source": "뉴스프리존",
+      "title": "충주시가족센터, ‘다문화엄마학교 3기’ 수료",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OMmdhT2hyS04wM1pJNjU5aEJIdUVLREhMZWRXTHF2bnFXSzJfTU9ZY09YQW5rMXNpZ3pJZEVWVFBaTWNjVXZWTWdfa3B6UmFwMFkzVmxNazRYS3BXRFB3Vk1GdG8wT0M3M2xMT3A0aEE4Z9IBckFVX3lxTE5OMmdhT2hyS04wM1pJNjU5aEJIdUVLREhMZWRXTHF2bnFXSzJfTU9ZY09YQW5rMXNpZ3pJZEVWVFBaTWNjVXZWTWdfa3B6UmFwMFkzVmxNazRYS3BXRFB3Vk1GdG8wT0M3M2xMT3A0aEE4Zw?oc=5",
+      "lead_source": "충청리뷰",
       "count": 1,
       "sources": [
-        "뉴스프리존"
+        "충청리뷰"
       ],
       "locales": [
         "국내"
@@ -2269,36 +2584,36 @@
         "다문화교육"
       ],
       "tags": [
-        "충남도의회",
-        "지자체",
-        "전입금",
-        "감소에"
+        "충주시가족센터",
+        "다문화엄마학교",
+        "3기",
+        "수료"
       ]
     },
     {
-      "title": "통일부 내년 예산 1조 2528억원 확정…'온라인 허위조작 대응' 반영",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GYldpT1BSak1oU19lNmFRQi04dEw1UmNya0dHZmZqWnZWVW11NGtmMHNwSTZXLVBWTFF4RWt2cWp5ZklnZWVSenBuNktkd2JkTGlZZk45OVhMcnBDdDFWYdIBeEFVX3lxTFAwNGRlRE9xZ1REbnVrTjNQUjEtbDFLQTd6WU1WeXhxWlpGSWRtY1VhcmRCbTNkSGJDSEhCY2wySzhRWTBKYkZsWVlJclBzcUg4ZWFQSUthdkp4RnlkVzY0aEF3b2t3WG5fZGpIZ084U0pidEFFSU54Mg?oc=5",
-      "lead_source": "뉴시스",
+      "title": "크리스마스 식탁 차린 현대카드, 100만좌 축포 쏜 우리카드 [카드 톡톡]",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CVFQ2SmNCeHJEVTM3UWxxb1RTcFEzRlJqR19PYVc0dUtQM0d2U1N2RzNtZWY5cmZUZGJGNFQxLW1SeXpWRnNsN2VYYzd3cTNDam91RlBCY2Z4MkIweWdKM1Rlc0w?oc=5",
+      "lead_source": "매일일보",
       "count": 1,
       "sources": [
-        "뉴시스"
+        "매일일보"
       ],
       "locales": [
         "국내"
       ],
       "keywords": [
-        "통일교육"
+        "현대시"
       ],
       "tags": [
-        "통일부",
-        "내년",
-        "예산",
-        "1조"
+        "크리스마스",
+        "식탁",
+        "차린",
+        "현대카드"
       ]
     },
     {
       "title": "통일부 내년 예산 1조2천500억…경협기업 추가보상 무산(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2QlYzYWstSlFVcjM5eU9UZndMb3dVX0ZuU0xVNjVQT2JlaGhqYUwyTU9QY2ZLVTd3VGYwYnBSNkNDLWg0d0lXTTRzcGxoOFlWY2hQdXZrV3psRHRXT0NLcNIBYEFVX3lxTFB2QlYzYWstSlFVcjM5eU9UZndMb3dVX0ZuU0xVNjVQT2JlaGhqYUwyTU9QY2ZLVTd3VGYwYnBSNkNDLWg0d0lXTTRzcGxoOFlWY2hQdXZrV3psRHRXT0NLcA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85dGlWWmNRODFjdVNBRkh1N2FqUFlYbURndWl2blQwdzRLM0swNFB1N3YxdTg2bkdMVDZfZHd0NW1OdVZmR0NGN3lBdTZMalRJOWYySDlLNlhNcmPSAWBBVV95cUxQdkJWM2FrLUpRVXIzOXlPVGZ3TG93VV9GblNMVTY1UE9iZWhoamFMMk1PUGNmS1U3d1RmMGJwUjZDQy1oNHdJV000c3BsaDhZVmNoUHV2a1d6bER0V09DS3A?oc=5",
       "lead_source": "연합뉴스",
       "count": 1,
       "sources": [
@@ -2315,6 +2630,90 @@
         "내년",
         "예산",
         "1조2천500억"
+      ]
+    },
+    {
+      "title": "파주 운정청소년센터·파주시 자치협력과, 체험으로 만나는 평화·통일 교육 운영",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oNlVsYmNlZ20xLVl5WnVXQjNLTDdMbE5VVzJ0MGs3c3piSjN6TGc3dndQNkhMbHRHOFVNRlpKNGtWRUoyZGo5OTNNVXdRdkh5cllRX3YybmE0VWVPWXNOMWtST0g3LW56?oc=5",
+      "lead_source": "경기청소년신문",
+      "count": 1,
+      "sources": [
+        "경기청소년신문"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "통일교육"
+      ],
+      "tags": [
+        "파주",
+        "운정청소년센터",
+        "파주시",
+        "자치협력과"
+      ]
+    },
+    {
+      "title": "파주시의회, 북한이탈주민 2세 지원 확대 촉구",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oRTVaT1hiclh5djIxZVlRTV9zM0pVNFlkLVFMS0VhdjZaNG5mTldQaWJNZzVDWHlGeEgyN3BZeERFWjJjaXlaajU0QjF2ajdSZFpPaUN5NDJnc3dGRGhYa2VtODVObDJp?oc=5",
+      "lead_source": "일간경기",
+      "count": 1,
+      "sources": [
+        "일간경기"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "북한이탈청소년"
+      ],
+      "tags": [
+        "파주시의회",
+        "북한이탈주민",
+        "2세",
+        "지원"
+      ]
+    },
+    {
+      "title": "포항시, 아동돌봄시설 종사자 대상 재무·회계 교육 실시",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vWFpXWHZWbVVWX1RsNy16czh0WmJYVEJnaGNyLUYyQnkzU0VUM0h3ODZGdGc5dGxUb1k2YnA5b29ZRVJXa21KdVFWNGpObTlNVXdsc0g4ZjNJSDFLSDMxUW5CSUo?oc=5",
+      "lead_source": "OMATE 시니어",
+      "count": 1,
+      "sources": [
+        "OMATE 시니어"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "문학교육"
+      ],
+      "tags": [
+        "포항시",
+        "아동돌봄시설",
+        "종사자",
+        "대상"
+      ]
+    },
+    {
+      "title": "하이퐁을 현대적인 국제 물류 허브로 개발합니다.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcnZyOTRJVUJtQWZfb0t0cVJNM1ZZdnh3LTlKVFp2NVBvc3R5VkxEQ2NVLW9yZDN0Tk1HMTZZMjlEMDM5NHFPZExfMF8xTkxSQ1BEbUdfaHNlaExyRXIzT3JBeExQYUNvZ3RNUXFuWVFjSTR1N0VCeUFQNVJNOXA3MjlMT1MyN0x3em1FcGxpZUxGb2lHSDNnTA?oc=5",
+      "lead_source": "Vietnam.vn",
+      "count": 1,
+      "sources": [
+        "Vietnam.vn"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "현대시"
+      ],
+      "tags": [
+        "하이퐁을",
+        "현대적인",
+        "국제",
+        "물류"
       ]
     },
     {
@@ -2339,12 +2738,12 @@
       ]
     },
     {
-      "title": "현대그린푸드, 간편식 생산라인 증설…상온·냉동 제품군 확대",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sUExsQ09WNkpVZjg0MnoyZUNTWW1KUU5nWkRuQlZrTElVQXBmdUs2NW5FNGE0VUM5MDlwZnRyTENTZ2pncXRqRFdpWU1ZeGN6SXRiZGtqM2FDQ2RZZTJnZNIBYEFVX3lxTE1sUExsQ09WNkpVZjg0MnoyZUNTWW1KUU5nWkRuQlZrTElVQXBmdUs2NW5FNGE0VUM5MDlwZnRyTENTZ2pncXRqRFdpWU1ZeGN6SXRiZGtqM2FDQ2RZZTJnZA?oc=5",
-      "lead_source": "연합뉴스",
+      "title": "현대카드, ‘크리스마스 마켓’ 등 연말 미식행사",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43bmlRMVNlc3JCZXlveEM0aHpobHl1WW1ia3NISmNmUmhUNzd4MU5ybXVVUGpBS1JWRmJhZTlUbk1yQm91UFdsS3JVeVJpLURVMHdnX29jZmp2MGhQWXpLak9lVmtUVzFxcmsyQkVWR1RHdFnSAXdBVV95cUxNR2dKNG42SzlXMUZiUFdOS3dVRFA4bFo4NUs0UUFZWTdneWRRQmQtR0dsdHRUY3NZMlBZUEhFUTd1SDFKUy16ZUlQREd4WF9PYTJHclRaaW5ETVpXYWZUclVyem1LTjhWZ0hmS3lWazVSSXg0YVd3Yw?oc=5",
+      "lead_source": "핀포인트뉴스",
       "count": 1,
       "sources": [
-        "연합뉴스"
+        "핀포인트뉴스"
       ],
       "locales": [
         "국내"
@@ -2353,115 +2752,10 @@
         "현대시"
       ],
       "tags": [
-        "현대그린푸드",
-        "간편식",
-        "생산라인",
-        "증설"
-      ]
-    },
-    {
-      "title": "현대글로비스, 국내 대표 ESG 평가서 물류기업 첫 우수기업 선정",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EeHl5WjMxMTJnZzdUaVZSRGkzSEZtbmdsRHFhaVFMdHZxcXFfSjNNamJ2NEtTNU5Lck10dHFGLThwc281bmJrOXE3cWhWLWhiaVZUQWo0M3ZJVjVNdm00ctIBYEFVX3lxTE5EeHl5WjMxMTJnZzdUaVZSRGkzSEZtbmdsRHFhaVFMdHZxcXFfSjNNamJ2NEtTNU5Lck10dHFGLThwc281bmJrOXE3cWhWLWhiaVZUQWo0M3ZJVjVNdm00cg?oc=5",
-      "lead_source": "연합뉴스",
-      "count": 1,
-      "sources": [
-        "연합뉴스"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "현대시"
-      ],
-      "tags": [
-        "현대글로비스",
-        "국내",
-        "대표",
-        "esg"
-      ]
-    },
-    {
-      "title": "현대엘리베이터 신임 대표이사에 이상훈 경영지원본부장",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVNllmYVp6WEJBcjgwVFNDNDB6UTg0eWF5cGZOdmhfZmVROHZ2UjVvSW5QNU5BTW5SalhCX1M2b2d4VnVEU3QxM2FkR053bHdnNkt5bkt1N0Nubi1BeDUxVNIBYEFVX3lxTFBVNllmYVp6WEJBcjgwVFNDNDB6UTg0eWF5cGZOdmhfZmVROHZ2UjVvSW5QNU5BTW5SalhCX1M2b2d4VnVEU3QxM2FkR053bHdnNkt5bkt1N0Nubi1BeDUxVA?oc=5",
-      "lead_source": "연합뉴스",
-      "count": 1,
-      "sources": [
-        "연합뉴스"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "현대시"
-      ],
-      "tags": [
-        "현대엘리베이터",
-        "신임",
-        "대표이사에",
-        "이상훈"
-      ]
-    },
-    {
-      "title": "현대자동차, 울산EV공장 준공식 개최",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vaDRFZHJ5Wjd2S0hPOTRHOE1VWi1lNUt0aWRscXVfRTRmaHhvVF9nb3kyWkVkVURMT0h0NzZlQ2I0YzFMMVVwc0g3Z3E1Q1B2OHZQX0lrVUlJYmdpSkw1QXRoTk5iVW9fTDFLZmNB?oc=5",
-      "lead_source": "https://www.koreasprint.com/",
-      "count": 1,
-      "sources": [
-        "https://www.koreasprint.com/"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "현대시"
-      ],
-      "tags": [
-        "현대자동차",
-        "울산ev공장",
-        "준공식",
-        "개최"
-      ]
-    },
-    {
-      "title": "현대제철, 한수원과 이산화탄소 포집·활용기술 개발 추진",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80c1NpNFFHcXpzV0x1dUxVdlhqdnlNa1JJM2dtMzNDWDJWRVhxX2N5aWliUXM4MmRVQmJ0NndfeUJLZWVHdXpqRWlqalZ2YkJuQmFJTVVxdjhFd3VKak1lV3R1aFFFUklJZm1zdg?oc=5",
-      "lead_source": "뉴스락",
-      "count": 1,
-      "sources": [
-        "뉴스락"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "현대시"
-      ],
-      "tags": [
-        "현대제철",
-        "한수원과",
-        "이산화탄소",
-        "포집"
-      ]
-    },
-    {
-      "title": "현대차 미래 이동수단 전환 선도 적극 지원",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82WHJPa0JVekQ0X2duQWdHWjlSN1cxUC1LaWZwSDVzanNTRVdCM0hTdTVMUWtKdm1ZbnFzMXRMQ1FJRk9KYnY3aU1xVUowNy1XZ09IRFNseDlQNGRlOTNGaC01bnY4Qmp0TmRZa1VhNA?oc=5",
-      "lead_source": "뉴스파이어",
-      "count": 1,
-      "sources": [
-        "뉴스파이어"
-      ],
-      "locales": [
-        "국내"
-      ],
-      "keywords": [
-        "현대시"
-      ],
-      "tags": [
-        "현대차",
-        "미래",
-        "이동수단",
-        "전환"
+        "현대카드",
+        "크리스마스",
+        "마켓",
+        "연말"
       ]
     },
     {
@@ -2486,8 +2780,29 @@
       ]
     },
     {
-      "title": "호치민시의 학생들이 문학 수업 시간에 인공지능을 활용하여 사이공에 대한 이야기를 전달하고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb1Ric3VfLTF2Nm9zYzdweW80b3RabUE2MVZHRFNTYzNOcnlyZG5sbHhTUTF6VTk0dzZ1dFFhUnJCaklDa1dwbXpSVmpLZFkySnlNbURsT21VaHRaQWZuamo4b0JDanJ5SWhhWXVkU1Rma0NqeHRQTUJwc0NpdklXaGNrWkthTGNyNmpFWUV3?oc=5",
+      "title": "현진건 ‘운수 좋은 날’, 100여 년 만에 연극으로 재탄생",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00aDZtVUF2ZEFJNlN3bGZESV8yVUZPWEVhMDBHYzZCV0VkSVJkcndlSjdISjdPNVhsZEl2b3ZIRnk2ZHdMbm5rbmctZ194LXRYdjlretIBWEFVX3lxTE1PeW0zZ0RkcEhNam1WeHBQTnhEV01UaUUzV1FMcnJjcDBVcm5vSlhDTkc4cWlwdWdTdzFULXMzWF9pQ2F6TTN4NnJjaW40SHQ4bkFYeHFoZk8?oc=5",
+      "lead_source": "미디어펜",
+      "count": 1,
+      "sources": [
+        "미디어펜"
+      ],
+      "locales": [
+        "국내"
+      ],
+      "keywords": [
+        "문학교육"
+      ],
+      "tags": [
+        "현진건",
+        "운수",
+        "좋은",
+        "100여"
+      ]
+    },
+    {
+      "title": "호치민시는 현대적인 OCOP 생태계를 구축하는 것을 목표로 합니다.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOXlienNDU3o0MU56d1JWUmhQV1Y0QlpGbjdLSFBoR1g1Yy10WHktUXpnTVFZVk1zTDliaUVfVUdOdTN2dGV4a0FueURBX3RiZlpVRFpscEdOeElRWG1wWExqUGYtUHRUM0NsS2dFaWRRMWdwQllBVUowTGlEeUhCTU5vLWVqVVNaOGdBOUNESWo?oc=5",
       "lead_source": "Vietnam.vn",
       "count": 1,
       "sources": [
@@ -2497,13 +2812,13 @@
         "국내"
       ],
       "keywords": [
-        "문학교육"
+        "현대시"
       ],
       "tags": [
-        "호치민시의",
-        "학생들이",
-        "문학",
-        "수업"
+        "호치민시는",
+        "현대적인",
+        "ocop",
+        "생태계를"
       ]
     }
   ]
