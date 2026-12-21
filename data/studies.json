@@ -1,6 +1,786 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "title": "An Analysis of Addressee Types in the Hyangga of the SAMGUK YUSA Toward the selection of texts for Korean writing Instruction",
+      "venue": "The Journal of Baekrok Korean Language and Literature Education",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Byoung-joon Lee"
+      ],
+      "doi": "10.63378/baekrok.38.2",
+      "url": "https://doi.org/10.63378/baekrok.38.2",
+      "query": "현대시 교육",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-12-21",
+      "group": "국문",
+      "title_ko": "『삼국유사』소재 향가의 발화 수신자 유형 분석 - 한국어 쓰기 교육 제재 선정을 위하여 -",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "Improving the Operation of the General Education Korean Language Curriculum and Instructional Design: Focusing on Instructors’ Perceptions and Needs",
+      "venue": "Teaching Korean as a Foreign Language",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Jiyoung Choi",
+        "Sunyoung Hwang",
+        "Jeehye Ha"
+      ],
+      "doi": "10.21716/tkfl.84.14",
+      "url": "https://doi.org/10.21716/tkfl.84.14",
+      "query": "국어과 교육과정",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-12-21",
+      "group": "국문",
+      "title_ko": "교양 한국어 교육과정 운영 및 수업 설계의 개선 방안 - 교수자의 인식과 요구를 중심으로 -",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "Korean Language Curriculum Research in Korea: Trends and Tasks over Half a Century",
+      "venue": "Teaching Korean as a Foreign Language",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Sun Hee Park"
+      ],
+      "doi": "10.21716/tkfl.84.4",
+      "url": "https://doi.org/10.21716/tkfl.84.4",
+      "query": "국어과 교육과정",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-12-21",
+      "group": "국문",
+      "title_ko": "국내 한국어 교육과정 연구의 반세기 동향과 과제",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "Analyzing the 2022 Revised English Curriculum through the Lens of Intercultural Communicative Competence",
+      "venue": "The Jounal of Cultural Exchange",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Jieun Lee"
+      ],
+      "doi": "10.30974/kaice.2026.15.6.8",
+      "url": "https://doi.org/10.30974/kaice.2026.15.6.8",
+      "query": "국어과 교육과정",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-12-21",
+      "group": "국문",
+      "title_ko": "상호문화의사소통능력 관점에서 본 2022 개정 영어과 교육과정 분석",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "Designing Korean–Vietnamese Tourism Translation and Interpreting Materials : A Multicultural Contact Zone Perspective",
+      "venue": "The Jounal of Cultural Exchange",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Thi Hoang Oanh Bach",
+        "Bun Calvin Lee"
+      ],
+      "doi": "10.30974/kaice.2026.15.6.13",
+      "url": "https://doi.org/10.30974/kaice.2026.15.6.13",
+      "query": "다문화 문학교육",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-12-21",
+      "group": "국문",
+      "title_ko": "다문화 접촉지대 관점의 한·베 관광통번역 교재 설계 연구 : 24개 단원의 구성 원리와 문화 중재를 중심으로",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "From Historical Experiences to Pedagogic Reflection: Pre- and In-Service Teachers’ Experiences during a Unification Education Field Trip",
+      "venue": "Korean Association For Learner-Centered Curriculum And Instruction",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Koun Choi"
+      ],
+      "doi": "10.22251/jlcci.2026.26.2.33",
+      "url": "https://doi.org/10.22251/jlcci.2026.26.2.33",
+      "query": "통일교육",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "국문",
+      "title_ko": "역사적 경험에서 교육적 성찰로: 예비⋅현직교사의 통일교육 현장체험학습 경험 연구",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "Proposed Policy Direction for Settlement Support for North Korean Defectors from a Gender Sensitive Perspective",
+      "venue": "Korean Journal of Political Science",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Sook-Do Kwon"
+      ],
+      "doi": "10.34221/kjps.2026.34.4.6",
+      "url": "https://doi.org/10.34221/kjps.2026.34.4.6",
+      "query": "북한이탈주민 교육",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-12-21",
+      "group": "국문",
+      "title_ko": "성인지적 관점에서 본 북한이탈주민 정착지원정책 방향 제안",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "Approaches to poetry education in primary and secondary education: A systematic review",
+      "venue": "L1 Educational Studies in Language and Literature",
+      "year": "2026",
+      "month": "12",
+      "authors": [
+        "J.A. Oosterheert",
+        "J.A. Ooms",
+        "K.A. van der Starre",
+        "M.R. Luinge"
+      ],
+      "doi": "10.21248/l1esll.2026.26.1.1224",
+      "url": "https://doi.org/10.21248/l1esll.2026.26.1.1224",
+      "query": "poetry education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Thai Poetry Rhyme Verification Using a Hybrid Rule-Based Approach for Education and GenAI",
+      "venue": "International Joint Symposium on Artificial Intelligence and Natural Language Processing (iSAI-NLP)",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Warit Yuvaniyam",
+        "Athit Phinyachok",
+        "Gunn Sanguankittipun",
+        "Leo Colombo"
+      ],
+      "doi": "10.1109/isai-nlp71652.2026.11833401",
+      "url": "https://doi.org/10.1109/isai-nlp71652.2026.11833401",
+      "query": "poetry education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Poetry and Politics: Towards an Aristotelian Educational Poetics",
+      "venue": "Advances in Social Science, Education and Humanities Research",
+      "year": "2026",
+      "month": "12",
+      "authors": [
+        "Zirong Ye"
+      ],
+      "doi": "10.2991/978-94-6239-897-9_5",
+      "url": "https://doi.org/10.2991/978-94-6239-897-9_5",
+      "query": "poetry education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Розділ 4. «I HATE POETRY»: A PEDAGOGICAL REFLECTION ON THE POWER OF UKRAINIAN WARTIME POETRY TO BROADEN AMERICAN STUDENTS’ LEARNING",
+      "venue": "",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Brent Shannon"
+      ],
+      "doi": "10.33402/litnaratyv.2026-189-21",
+      "url": "https://doi.org/10.33402/litnaratyv.2026-189-21",
+      "query": "poetry pedagogy",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Translanguaging as a resource in Setswana Poetry classrooms",
+      "venue": "Journal of Education Society & Multiculturalism",
+      "year": "2026",
+      "month": "12",
+      "authors": [
+        "Aron Ramohlabi",
+        "Sboniso Praisegod Zondi"
+      ],
+      "doi": "10.2478/jesm-2026-0028",
+      "url": "https://doi.org/10.2478/jesm-2026-0028",
+      "query": "poetry pedagogy",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Discursive legitimation of retaliatory violence in the poetry of ʿAmr ibn Barrāqah",
+      "venue": "Social Sciences &amp; Humanities Open",
+      "year": "2027",
+      "month": "03",
+      "authors": [
+        "Matrokhim",
+        "Yassirly Amrona Rosyada",
+        "Abdullahi Hussein Moalim Shariif"
+      ],
+      "doi": "10.1016/j.ssaho.2026.103767",
+      "url": "https://doi.org/10.1016/j.ssaho.2026.103767",
+      "query": "poetry pedagogy",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "<i>Poetry in Sagas of Icelanders</i>",
+      "venue": "Speculum",
+      "year": "2027",
+      "month": "01",
+      "authors": [
+        "William Sayers"
+      ],
+      "doi": "10.1086/744343",
+      "url": "https://doi.org/10.1086/744343",
+      "query": "poetry pedagogy",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Russian Cultural Awareness in Foreign Language Education: A Linguocultural Approach to Developing Intercultural Competence",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Mohammadmahdi Rubin"
+      ],
+      "doi": "10.5281/zenodo.23844814",
+      "url": "https://doi.org/10.5281/zenodo.23844814",
+      "query": "intercultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Literary Texts as Pedagogical Mediators in Russian as a Foreign Language Education: An Integrated Conceptual Framework for Developing Intercultural Communicative Competence in Iranian Higher Education",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Mohammadmahdi Rubin"
+      ],
+      "doi": "10.5281/zenodo.23844868",
+      "url": "https://doi.org/10.5281/zenodo.23844868",
+      "query": "intercultural education literary text",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "The catalyst effect: cultural scaffolding in literary-based intercultural communicative language education",
+      "venue": "Educational Role of Language Journal",
+      "year": "2026",
+      "month": "09",
+      "authors": [
+        "Oussama Ahmed Gaid"
+      ],
+      "doi": "10.36534/erlj.2026.04.07",
+      "url": "https://doi.org/10.36534/erlj.2026.04.07",
+      "query": "intercultural education literary text",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Literary Translation as an Impediment to Intercultural Understanding: Perspectives from Translation Specialists and Interculturalists",
+      "venue": "Arabic Journal for Translation Studies",
+      "year": "2026",
+      "month": "11",
+      "authors": [
+        "Mohammed El-Haddouchi",
+        "Taoufiq MHAMDI",
+        "Jaouad Moumni"
+      ],
+      "doi": "10.63939/ajts.yqgs6w92",
+      "url": "https://doi.org/10.63939/ajts.yqgs6w92",
+      "query": "intercultural education literary text",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "DEVELOPİNG TOLERANCE AND INTERCULTURAL DİALOGUE SKİLLS THROUGH INTERACTİVE TEACHİNG METHODS",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": "2026",
+      "month": "12",
+      "authors": [
+        "Gunel Hummatova (Paniyeva) Saleh",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "doi": "10.5281/zenodo.25415803",
+      "url": "https://doi.org/10.5281/zenodo.25415803",
+      "query": "intercultural education literary text",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Pre-service English teachers’ intercultural awareness of othering: Insights from CLA",
+      "venue": "Jurnal Penelitian Humaniora",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Indah Permatasari"
+      ],
+      "doi": "10.21831/hum.v31i2.102405",
+      "url": "https://doi.org/10.21831/hum.v31i2.102405",
+      "query": "intercultural education literary text",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Literature from a critical intercultural lens: toward a decolonial perspective in the English language classroom",
+      "venue": "Educational Role of Language Journal",
+      "year": "2026",
+      "month": "09",
+      "authors": [
+        "Rosa Ascención Espinoza Cid"
+      ],
+      "doi": "10.36534/erlj.2026.04.03",
+      "url": "https://doi.org/10.36534/erlj.2026.04.03",
+      "query": "intercultural education literary text",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Color as a semiotic resource in literary discourse: Linguocultural and educational perspectives from Alisher Navoi's ghazals",
+      "venue": "Social Sciences & Humanities Open",
+      "year": "2026",
+      "month": "09",
+      "authors": [
+        "Sabohatxon Yusupova",
+        "Nargiza Rustamovna Umarova"
+      ],
+      "doi": "10.1016/j.ssaho.2026.103678",
+      "url": "https://doi.org/10.1016/j.ssaho.2026.103678",
+      "query": "intercultural education literary text",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "THE ESSENCE OF MULTİCULTURAL EDUCATİON AND THEORETİCAL-PEDAGOGİCAL FOUNDATİONS OF ITS APPLİCATİON İN LİTERATURE TEACHİNG",
+      "venue": "International Journal of Literature and Language Studies",
+      "year": "2026",
+      "month": "12",
+      "authors": [
+        "Gunel Hummatova (Paniyeva) Saleh"
+      ],
+      "doi": "",
+      "url": "https://jiujournal.org/index.php/ijlls/article/view/1690",
+      "query": "intercultural education literary text",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "THE ESSENCE OF MULTİCULTURAL EDUCATİON AND THEORETİCAL-PEDAGOGİCAL FOUNDATİONS OF ITS APPLİCATİON İN LİTERATURE TEACHİNG",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": "2026",
+      "month": "12",
+      "authors": [
+        "Worldly Knowledge Publishing Centre",
+        "Gunel Hummatova (Paniyeva) Saleh"
+      ],
+      "doi": "10.5281/zenodo.25415408",
+      "url": "https://doi.org/10.5281/zenodo.25415408",
+      "query": "intercultural education literary text",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Conceptualizing the axiological paradigm of language and literature education",
+      "venue": "Educational Challenges",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Tetiana Veretiuk"
+      ],
+      "doi": "10.34142/2709-7986.2026.31.2.06",
+      "url": "https://doi.org/10.34142/2709-7986.2026.31.2.06",
+      "query": "intercultural education literary text",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Pancasila Education and Multiculturalism in the Digital Era: A Systematic Literature Review on Tolerance and Digital Citizenship",
+      "venue": "INTERNATIONAL JOURNAL OF MULTIDISCIPLINARY RESEARCH AND ANALYSIS",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Farida Catur Wahyu Anggriyani"
+      ],
+      "doi": "10.47191/ijmra/v9-i10-25",
+      "url": "https://doi.org/10.47191/ijmra/v9-i10-25",
+      "query": "multicultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Strategies of Islamic Education Teachers in Cultivating Interreligious Tolerance Among Students in Multicultural Schools: A Literature Review",
+      "venue": "International Journal of Sustainable Applied Sciences",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Ummul Khair",
+        "Saepudin Saepudin",
+        "Rapia Arcanita"
+      ],
+      "doi": "10.59890/ijsas.v4i10.85",
+      "url": "https://doi.org/10.59890/ijsas.v4i10.85",
+      "query": "multicultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Managing Multicultural Teams in International Education Expos: A Literature Review of Cross-Cultural Collaboration and Project Performance in Germany",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": "2026",
+      "month": "12",
+      "authors": [
+        "Alimova Zebiniso Farxodjon qizi"
+      ],
+      "doi": "10.5281/zenodo.25329422",
+      "url": "https://doi.org/10.5281/zenodo.25329422",
+      "query": "multicultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Philosophical Approach To Interdisciplinary Studies Of Education Multicultural Islam",
+      "venue": "EL-Ghiroh",
+      "year": "2026",
+      "month": "09",
+      "authors": [
+        "Yesi Arikarani",
+        "Taufik Mukmin",
+        "Mawardi Lubis",
+        "Nurlila Kamsi"
+      ],
+      "doi": "",
+      "url": "https://jurnal.staibsllg.ac.id/index.php/el-ghiroh/article/view/1786",
+      "query": "multicultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Multicultural and Inclusive Education Policy: A Critical Analysis of the Development of Islamic Education in Indonesia",
+      "venue": "AT-TURAS: Jurnal Studi Keislaman",
+      "year": "2026",
+      "month": "09",
+      "authors": [
+        "Andri Sukrinaldi",
+        "Yuliharti Yuliharti",
+        "Hariza Riza Hasyim"
+      ],
+      "doi": "10.33650/at-turas.v13i3.15850",
+      "url": "https://doi.org/10.33650/at-turas.v13i3.15850",
+      "query": "multicultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Contextual Christian Education in Multicultural Societies: Insights from Indonesia",
+      "venue": "International Journal of Contemporary Sciences",
+      "year": "2026",
+      "month": "09",
+      "authors": [
+        "Silas Sudarman"
+      ],
+      "doi": "10.55927/kpq1rf02",
+      "url": "https://doi.org/10.55927/kpq1rf02",
+      "query": "multicultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Integrative-Inclusive Islamic Religious Education as an Effort to Build Multicultural Education in the Modern Era",
+      "venue": "Journal of English Language and Education",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Ahmad Ardani",
+        "Muhammad Fakhriz Zaman",
+        "Muhammad Misbah"
+      ],
+      "doi": "10.31004/jele.v11i5.2875",
+      "url": "https://doi.org/10.31004/jele.v11i5.2875",
+      "query": "multicultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Education as a Communicative Practice: Social Cohesion in Multicultural Societies from the Perspective of Islamic Education",
+      "venue": "Kutubkhanah",
+      "year": "2026",
+      "month": "12",
+      "authors": [
+        "Riska Syafitri",
+        "Andi Syahputra"
+      ],
+      "doi": "10.24014/kutubkhanah.v26i2.41400",
+      "url": "https://ejournal.uin-suska.ac.id/index.php/Kutubkhanah/article/view/41400",
+      "query": "multicultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Academic burnout in multicultural pre-service teacher education: a conceptual model",
+      "venue": "International Journal of Evaluation and Research in Education (IJERE)",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Kriangsak Rattakul",
+        "Lanlalit Seubpradit"
+      ],
+      "doi": "10.11591/ijere.v15i5.39936",
+      "url": "https://doi.org/10.11591/ijere.v15i5.39936",
+      "query": "multicultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Multicultural Education, Disability Studies, and Inclusive Teacher Preparation: An Intersectional Framework",
+      "venue": "IGI Global eBooks",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Tendai Charles",
+        "Marwa El Khouly"
+      ],
+      "doi": "10.4018/979-8-2600-4850-4.ch005",
+      "url": "https://doi.org/10.4018/979-8-2600-4850-4.ch005",
+      "query": "multicultural literature education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "DIGITAL LIBRARIES AND KNOWLEDGE MANAGEMENT IN MULTICULTURAL ENVIRONMENTS: LIBRARIAN’S PERSPECTIVES",
+      "venue": "International Journal on Integrated Information Management",
+      "year": "2114",
+      "month": "12",
+      "authors": [
+        "Emmanouel Garoufallou",
+        "Stella Asderi",
+        "Damiana Koutsomiha"
+      ],
+      "doi": "10.15556/ijiim.01.02.004",
+      "url": "https://doi.org/10.15556/ijiim.01.02.004",
+      "query": "multicultural literature education",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "The Use of an Intercultural Approach in Teaching German to Develop Communicative Competence in a Foreign Language",
+      "venue": "Academic Visions",
+      "year": "2026",
+      "month": "09",
+      "authors": [
+        "Оксана Бойко",
+        "Nataliia V. Zarichanska",
+        "Sorina Solomko"
+      ],
+      "doi": "10.66556/2786-586x.59.boiko-o",
+      "url": "https://doi.org/10.66556/2786-586x.59.boiko-o",
+      "query": "intercultural competence literature teaching",
+      "lang": "uk",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "MULTILINGUALISM AS A KEY COMPETENCE IN THE GLOBALIZED WORLD: EDUCATIONAL INCLUSION, INTERCULTURAL COMMUNICATION, AND LINGUISTIC DIVERSITY",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": "2026",
+      "month": "10",
+      "authors": [
+        "Tog'ayeva Munojat",
+        "Djavotova Marjona"
+      ],
+      "doi": "10.5281/zenodo.23719713",
+      "url": "https://doi.org/10.5281/zenodo.23719713",
+      "query": "intercultural competence literature teaching",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "“We Can Contribute”: Troubling the Position of “the Helped” in Socially Engaged Art Education with North Korean Refugee-Background Youth",
+      "venue": "조형교육",
+      "year": "2026",
+      "month": "09",
+      "authors": [
+        "Society for Art Education of Korea",
+        "Kihyun NAM Kihyun NAM"
+      ],
+      "doi": "10.25297/aer.2026.99.2.165",
+      "url": "https://doi.org/10.25297/aer.2026.99.2.165",
+      "query": "North Korean refugee youth education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "Changes in Student Composition and Emerging Educational Challenges in Alternative Schools for North Korean Refugee Youth: Focusing on Third-Country-Born Students",
+      "venue": "Multicultural Education Studies",
+      "year": "2026",
+      "month": "09",
+      "authors": [
+        "Seonah You",
+        "Gyeong-hwa Lee"
+      ],
+      "doi": "10.14328/mes.2026.9.30.505",
+      "url": "https://doi.org/10.14328/mes.2026.9.30.505",
+      "query": "North Korean refugee youth education",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문",
+      "title_ko": "탈북 대안학교의 학생 구성 변화와 교육적 과제: 제3국 출생 학생을 중심으로",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "The specificity of the image-sense in translating film titles (based on the English and Korean languages)",
+      "venue": "Sibirskiy filologicheskiy zhurnal",
+      "year": "2031",
+      "month": "01",
+      "authors": [
+        "E. A. Kolodinа",
+        "I. V. Pashkova"
+      ],
+      "doi": "10.17223/18137083/55/20",
+      "url": "https://doi.org/10.17223/18137083/55/20",
+      "query": "North Korean defector adolescents",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
+    {
+      "title": "A Study on Inserted Poems of Korean Translation of 'Yeonhaeng-ilgi' by Possessed by the National Library of Korea",
+      "venue": "인문학연구",
+      "year": "2027",
+      "month": "07",
+      "authors": [
+        "Yang-won Cho"
+      ],
+      "doi": "10.47293/ihumjj.2024.37.10",
+      "url": "https://doi.org/10.47293/ihumjj.2024.37.10",
+      "query": "North Korean defector adolescents",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-12-21",
+      "group": "영문",
+      "title_ko": "국립중앙도서관 소장 한글본 『연행일긔』 삽입시 연구",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "The Influence of Korean Early Language on the Creation of Chinese Characters - Based on the Relationship between The “丯sound” Bundle of Letters and the Ancient Korean Language -",
+      "venue": "인문학연구",
+      "year": "2027",
+      "month": "07",
+      "authors": [
+        "Eun Ju Kim",
+        "Ha Jong Kim"
+      ],
+      "doi": "10.47293/ihumjj.2024.37.12",
+      "url": "https://doi.org/10.47293/ihumjj.2024.37.12",
+      "query": "North Korean defector adolescents",
+      "lang": "",
+      "source": "Crossref",
+      "added": "2026-12-21",
+      "group": "영문",
+      "title_ko": "한국어 祖語가 한자 창제에 미친 영향 - ‘丯聲’系字 고대한국어 대응관계를 중심으로 -",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "A Performance-Oriented Approach to Classical Korean Literature Education in the 2022 Revised Korean Language Arts Curriculum — Critical Reception of Classical Literature and Its Modern Adaptations through Spatiotemporal Distance —",
+      "venue": "어문론집",
+      "year": "2026",
+      "month": "09",
+      "authors": [
+        "Haein Yoo"
+      ],
+      "doi": "10.15565/jll.2026.9.107.223",
+      "url": "https://doi.org/10.15565/jll.2026.9.107.223",
+      "query": "Korean language arts curriculum",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문",
+      "title_ko": "2022 개정 국어과 교육과정에서 고전문학의 수행적 교육 방안 ― 시공간적 거리감을 활용한 고전과 현대적 변용 작품의 비평적 수용 ―",
+      "title_ko_source": "원제"
+    },
+    {
+      "title": "Designing an On-Premise, RAG-Based Rater Training Program for Korean Language Arts Essay Assessment",
+      "venue": "Institute of Brain-based Education Korea National University of Education",
+      "year": "2026",
+      "month": "09",
+      "authors": [
+        "Jinhwan Son"
+      ],
+      "doi": "10.31216/bdl.2026.16.3.8",
+      "url": "https://doi.org/10.31216/bdl.2026.16.3.8",
+      "query": "Korean language arts curriculum",
+      "lang": "en",
+      "source": "OpenAlex",
+      "added": "2026-12-21",
+      "group": "영문"
+    },
     {
       "title": "생태적 삶의 지향을 위한 현대시 교육 연구 -식물성에 대한 주목과 관계 속의 주체 되기-",
       "venue": "문학과환경",
@@ -10031,843 +10811,6 @@
       "title_ko": "북한이탈주민 어머니의 한국 출생 청소년 자녀 양육 및 교육의 어려움과 대처 경험",
       "title_ko_source": "원제",
       "month": "06"
-    },
-    {
-      "title": "North Korean Defectors’ Mobile Device Utilization and Satisfaction: Mediating Effect of Social Capital",
-      "venue": "Studies on humanities and social sciences",
-      "year": "2024",
-      "authors": [
-        "Jang Youngeun"
-      ],
-      "doi": "10.62783/shss.6.5.35",
-      "url": "http://dx.doi.org/10.62783/shss.6.5.35",
-      "query": "북한이탈주민 교육",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "국문",
-      "title_ko": "북한이탈주민 모바일기기 활용과 만족도: 사회자본의 매개효과",
-      "title_ko_source": "원제",
-      "month": "10"
-    },
-    {
-      "title": "Nation, Gender, and Politics - The “Null Curriculum” of Korean Classical Poetry Education",
-      "venue": "우리말글",
-      "year": "2026",
-      "authors": [
-        "Young-zae Park"
-      ],
-      "doi": "10.33335/kll.107.1",
-      "url": "https://doi.org/10.33335/kll.107.1",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "민족, 젠더, 정치 : 고전시가 교육이 가르치(지 않)는 것들 - 2022 개정 국어과 교과서의 송강가사 수록 양상에 관한 비판적 고찰",
-      "title_ko_source": "원제",
-      "month": "08"
-    },
-    {
-      "title": "Cultivating Resistance: Poetry as a Therapeutic Vessel for Navigating Inequities in Education",
-      "venue": "Emerald Group Publishing Limited eBooks",
-      "year": "2026",
-      "authors": [
-        "Darius Phelps"
-      ],
-      "doi": "10.1108/978-1-80686-459-120261016",
-      "url": "https://doi.org/10.1108/978-1-80686-459-120261016",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "저항력 키우기: 교육의 불평등을 헤쳐나가기 위한 치료용 그릇으로서의 시",
-      "title_ko_source": "기계번역",
-      "month": "09"
-    },
-    {
-      "title": "Environmental Linguistic Narratives in the Poetry of Elementary School Teacher Education Students",
-      "venue": "Jurnal Onoma Pendidikan Bahasa dan Sastra",
-      "year": "2026",
-      "authors": [
-        "Nurhaedah Nurhaedah",
-        "Juanda Juanda"
-      ],
-      "doi": "10.30605/1bnz2f49",
-      "url": "https://doi.org/10.30605/1bnz2f49",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "초등학교 교사교육생의 시에 나타난 환경언어학적 서술",
-      "title_ko_source": "기계번역",
-      "month": "08"
-    },
-    {
-      "title": "Place‑Based Poetry Teaching for Sustainability Competence in EFL Teacher Education",
-      "venue": "Lund Journal of English Studies",
-      "year": "2026",
-      "authors": [
-        "Ellen Turner",
-        "Barbara Barrow"
-      ],
-      "doi": "10.48148/ljes.6202629569",
-      "url": "https://doi.org/10.48148/ljes.6202629569",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "EFL 교사 교육의 지속 가능성 역량을 위한 장소 기반 시 교육",
-      "title_ko_source": "기계번역",
-      "month": "09"
-    },
-    {
-      "title": "Transforming Poetry Instruction: Emerging Pedagogies and New Directions in Literary Education (2020–2026)",
-      "venue": "Al-Farooq Journal of Sciences",
-      "year": "2026",
-      "authors": [
-        "Amna Mohammed Al Fallah Al Karmaji"
-      ],
-      "doi": "10.65405/ctc8sy56",
-      "url": "https://doi.org/10.65405/ctc8sy56",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "변화하는 시 교육: 신흥 교육학 및 문학교육의 새로운 방향 (2020–2026)",
-      "title_ko_source": "기계번역",
-      "month": "09"
-    },
-    {
-      "title": "ONLINE POETRY AS A MEDIUM FOR CHARACTER EDUCATION: A CONTENT ANALYSIS OF SEVENTEEN INDONESIAN POEMS",
-      "venue": "LEARNING Jurnal Inovasi Penelitian Pendidikan dan Pembelajaran",
-      "year": "2026",
-      "authors": [
-        "Muhammad Arief Budiman",
-        "Dhea Adeliva Jajuwanda",
-        "Dinda Fakhira Ramadhani",
-        "Ilmi Hidayah"
-      ],
-      "doi": "10.51878/learning.v6i4.15299",
-      "url": "https://doi.org/10.51878/learning.v6i4.15299",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "성격 교육을 위한 매체로서의 온라인 시: 17편의 인도네시아 시에 대한 내용 분석",
-      "title_ko_source": "기계번역",
-      "month": "09"
-    },
-    {
-      "title": "Integrating classical Chinese poetry into junior secondary geography education to foster geographical competencies: a case study of the lesson “regional differences in classical Chinese poetry”",
-      "venue": "Frontiers in Education",
-      "year": "2026",
-      "authors": [
-        "Peng Zhang",
-        "Lu Cao",
-        "Sen Jia",
-        "Yi Ren"
-      ],
-      "doi": "10.3389/feduc.2026.1944205",
-      "url": "https://doi.org/10.3389/feduc.2026.1944205",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "지리적 역량을 함양하기 위해 중국 고전시를 중학교 지리 교육에 통합: “중국 고전시의 지역적 차이” 수업 사례 연구",
-      "title_ko_source": "기계번역",
-      "month": "09"
-    },
-    {
-      "title": "Decolonising Climate Change Education for isiZulu-Speaking Communities through Zulu Poetry",
-      "venue": "Journal of arts, humanities and social science.",
-      "year": "2026",
-      "authors": [
-        "Sandiso Ngcobo",
-        "Ntokozo Zulu"
-      ],
-      "doi": "10.69739/jahss.v3i3.2127",
-      "url": "https://doi.org/10.69739/jahss.v3i3.2127",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "줄루어 시를 통해 이시줄루어 사용 공동체를 위한 탈식민지화 기후 변화 교육",
-      "title_ko_source": "기계번역",
-      "month": "09"
-    },
-    {
-      "title": "MATERNAL POETRY AS A RESOURCE OF INTERGENERATIONAL CONTINUITY IN PRESCHOOL EDUCATION: THE FIRST STAGE OF THE PROJECT IN THE CITY OF SURGUT",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "year": "2026",
-      "authors": [
-        "Кожевникова Виктория Витальевна",
-        "Veta A. Doshchanova"
-      ],
-      "doi": "10.5281/zenodo.23278368",
-      "url": "https://doi.org/10.5281/zenodo.23278368",
-      "query": "poetry education",
-      "lang": "ru",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "유치원 교육에서 세대 간 연속성의 자원으로서의 모성 시: 수르구트 시에서 프로젝트의 첫 번째 단계",
-      "title_ko_source": "기계번역"
-    },
-    {
-      "title": "Exploring Psycholiterary Dimensions in Fifth-Grade Students’ Acrostic Poetry: A Qualitative Study in Elementary Language Education",
-      "venue": "PrimaryEdu - Journal of Primary Education",
-      "year": "2026",
-      "authors": [
-        "Deni Chandra",
-        "Vismaia Sabariah Damayanti",
-        "Isah Cahyani"
-      ],
-      "doi": "10.22460/pej.v10i2.7295",
-      "url": "https://doi.org/10.22460/pej.v10i2.7295",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "5학년 학생들의 아크로스틱 시를 통한 심리문학적 차원 탐구: 초등국어교육의 질적 연구",
-      "title_ko_source": "기계번역",
-      "month": "09"
-    },
-    {
-      "title": "Internalizing Empathy Through Audiobook-Based Poetry Listening Instruction Among Indonesian Language Education Students",
-      "venue": "IDEAS Journal on English Language Teaching and Learning Linguistics and Literature",
-      "year": "2026",
-      "authors": [
-        "Eka Sartika",
-        "Ayu Hidayanti Ali"
-      ],
-      "doi": "",
-      "url": "https://ejournal.iainpalopo.ac.id/index.php/ideas/article/view/12780",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "인도네시아 언어교육 학생들의 오디오북 기반 시 청취 지도를 통한 공감 내면화",
-      "title_ko_source": "기계번역"
-    },
-    {
-      "title": "STUDENTS’ DIFFICULTIES IN POETRY COMPREHENSION AND ASSOCIATED AFFECTIVE FACTORS AMONG EARLY-STAGE ENGLISH EDUCATION STUDENTS AT UNIVERSITAS JAMBI",
-      "venue": "Pendas Jurnal Ilmiah Pendidikan Dasar",
-      "year": "2026",
-      "authors": [
-        "Detaria",
-        "Reny Heryanti",
-        "Yulhenli Thabran"
-      ],
-      "doi": "10.23969/jp.v11i03.68430",
-      "url": "https://journal.unpas.ac.id/index.php/pendas/article/view/68430",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "잠비 대학교 (UNIVERSITAS JAMBI) 의 초기 단계 영어 교육 학생들의 시 이해 및 관련 정서적 요인에 대한 학생들의 어려움",
-      "title_ko_source": "기계번역"
-    },
-    {
-      "title": "Bu Nyai's Adaptive Poetry as a Media for Education and Provision for Islamic Preaching for Students at the Al-Yasini Integrated Islamic Boarding School in Pasuruan",
-      "venue": "JOURNAL OF EDUCATIONAL SCIENCES",
-      "year": "2026",
-      "authors": [
-        "Chalimatus Sa’diyah",
-        "Mohammad Afifulloh",
-        "Fita Mustafida"
-      ],
-      "doi": "10.31258/jes.10.10.p.1065-1081",
-      "url": "https://jes.ejournal.unri.ac.id/index.php/JES/article/view/2707",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "파수루안의 알 야시니 통합 이슬람 기숙 학교 학생들을 위한 이슬람 전도를 위한 교육 및 제공을 위한 미디어로서의 부 나이의 적응적 시",
-      "title_ko_source": "기계번역"
-    },
-    {
-      "title": "Narrative Scaffolds in Chemistry Education: Story, Film, and Poetry in Teaching Chemical Process Models and Instrumentation A qualitative discourse analysis of educational genres in analytical chemistry",
-      "venue": "",
-      "year": "2026",
-      "authors": [
-        "Mohsen Dolatabadi"
-      ],
-      "doi": "10.13140/rg.2.2.16982.00325",
-      "url": "https://doi.org/10.13140/rg.2.2.16982.00325",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "Narrative Scaffolds in Chemistry Education: Story, Film, and Poetry in Teaching Chemical Process Models and Instrumentation 분석화학 교육 장르에 대한 질적 담론 분석",
-      "title_ko_source": "기계번역"
-    },
-    {
-      "title": "Romantic and Victorian Poetry",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "year": "2026",
-      "authors": [
-        "Moamel Almozany"
-      ],
-      "doi": "10.5281/zenodo.23284594",
-      "url": "https://doi.org/10.5281/zenodo.23284594",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "낭만주의와 빅토리아 시대의 시",
-      "title_ko_source": "기계번역"
-    },
-    {
-      "title": "Poetry",
-      "venue": "",
-      "year": "2026",
-      "authors": [
-        "Daniel Whiting"
-      ],
-      "doi": "10.1093/9780197843284.003.0008",
-      "url": "https://doi.org/10.1093/9780197843284.003.0008",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "시집",
-      "title_ko_source": "기계번역",
-      "month": "11"
-    },
-    {
-      "title": "ANIMATING NATURE: PERSONIFICATION IN MALAYSIAN AND AMERICAN NATURE-THEMED POETRY",
-      "venue": "Quantum Journal of Social Sciences and Humanities",
-      "year": "2026",
-      "authors": [
-        "AFEEFAH ADZRA SHOFI NUR",
-        "Maizura Mohd Noor"
-      ],
-      "doi": "10.55197/qjssh.v7i4.1273",
-      "url": "https://doi.org/10.55197/qjssh.v7i4.1273",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "자연 애니메이션: 말레이시아와 미국 자연을 주제로 한 시의 인물화",
-      "title_ko_source": "기계번역",
-      "month": "08"
-    },
-    {
-      "title": "Poetry and drama: 20th and 21st centuries",
-      "venue": "",
-      "year": "2026",
-      "authors": [
-        "Judith Hawley"
-      ],
-      "doi": "10.1093/9780191889578.003.0004",
-      "url": "https://doi.org/10.1093/9780191889578.003.0004",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "시와 드라마: 20세기와 21세기",
-      "title_ko_source": "기계번역",
-      "month": "11"
-    },
-    {
-      "title": "CONTRIBUTION OF NISSIM EZEKIEL TO INDIAN ENGLISH POETRY",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "year": "2026",
-      "authors": [
-        "K.V. Sridevi"
-      ],
-      "doi": "10.5281/zenodo.22279148",
-      "url": "https://ierj.in/journal/index.php/ierj/article/view/5648",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "인도 영어 시에 대한 Nissim Ezekiel의 공헌",
-      "title_ko_source": "기계번역"
-    },
-    {
-      "title": "Poetry and ideology: the effect of the politics of the interwar years and the Spanish Civil War on the poetry of César Vallejo",
-      "venue": "Warwick Research Archive Portal (University of Warwick)",
-      "year": "2026",
-      "authors": [
-        "George Lambie"
-      ],
-      "doi": "10.82444/warw.33763234",
-      "url": "http://wrap.warwick.ac.uk/106530/1/WRAP_Theses_Lambie_1987.pdf",
-      "query": "poetry education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "시와 이데올로기: 전간기와 스페인 내전의 정치가 세자르 바예호의 시에 미치는 영향",
-      "title_ko_source": "기계번역"
-    },
-    {
-      "title": "Scaffolding Poetry Pedagogy: An Action Research among Bachelor Students",
-      "venue": "English Language Teaching Perspectives",
-      "year": "2026",
-      "authors": [
-        "Krishna Prasad Parajuli",
-        "Samuel Lari-Collins"
-      ],
-      "doi": "10.3126/eltp.v11i1.98811",
-      "url": "https://doi.org/10.3126/eltp.v11i1.98811",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "비계 시 교육학: 학사 학생들의 행동 연구",
-      "title_ko_source": "기계번역",
-      "month": "08"
-    },
-    {
-      "title": "Contemporary Pedagogy in English Literature: Traditional Practices, Challenges, and Pedagogical Innovations in Teaching Poetry",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "year": "2026",
-      "authors": [
-        "Mr. Akhilesh Kumar",
-        "Dr. Vibha Singh"
-      ],
-      "doi": "10.5281/zenodo.23643467",
-      "url": "https://doi.org/10.5281/zenodo.23643467",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "현대 영문학 교육학: 시를 가르치는 전통적 실천, 도전, 교육학적 혁신",
-      "title_ko_source": "기계번역"
-    },
-    {
-      "title": "Enhancing the Pedagogy of Poetry Analysis Through the Linguistic Stylistic Method",
-      "venue": "SOKOTO JOURNAL OF LINGUISTICS AND COMMUNICATION STUDIES",
-      "year": "2026",
-      "authors": [
-        "Gbenga Julius Joseph",
-        "Thomas Michael Abah",
-        "Bizuum Godwill Yadok"
-      ],
-      "doi": "10.36349/sojolics.2026.v02i02.035",
-      "url": "https://doi.org/10.36349/sojolics.2026.v02i02.035",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "언어적 문체법을 통한 시 분석의 교육학 향상",
-      "title_ko_source": "기계번역",
-      "month": "08"
-    },
-    {
-      "title": "Harmonizing Pedagogy: The Efficacy of AI-Generated Musical Mnemonics for Poetry Retention",
-      "venue": "CRC Press eBooks",
-      "year": "2026",
-      "authors": [
-        "Valarmathi Subramaniam",
-        "S Varshavardhini",
-        "P. Pallavan"
-      ],
-      "doi": "10.1201/9781003787709-90",
-      "url": "https://doi.org/10.1201/9781003787709-90",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "Harmonizing Pedagogy: The Efficacy of AI-Generated Musical Mnemonics for Poetry Retention (시 보존을 위한 AI 생성 뮤지컬 연상법의 효능)",
-      "title_ko_source": "기계번역",
-      "month": "10"
-    },
-    {
-      "title": "12. Poetry and the Imaginary/ies: Conceptual, Pedagogical, and Institutional Implications of (Un)Constrained Expression",
-      "venue": "Utah State University Press eBooks",
-      "year": "2026",
-      "authors": [
-        "Mara Lee Grayson"
-      ],
-      "doi": "10.7330/9781646429394.c018",
-      "url": "https://doi.org/10.7330/9781646429394.c018",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "12. 시와 상상: (Un) 제한된 표현의 개념적, 교육학적, 제도적 함의",
-      "title_ko_source": "기계번역",
-      "month": "12"
-    },
-    {
-      "title": "Implementing Poetry as an Integrative Pedagogical Medium for Language and Literary Development: Evidence from Indonesian Elementary Classrooms",
-      "venue": "Journal of General Education and Humanities",
-      "year": "2026",
-      "authors": [
-        "Diplan Diplan",
-        "Ernawatie Ernawatie",
-        "Rini Rini"
-      ],
-      "doi": "10.58421/gehu.v5i4.1610",
-      "url": "https://doi.org/10.58421/gehu.v5i4.1610",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "언어 및 문학 발전을 위한 통합 교육 매체로서의 시 구현: 인도네시아 초등 교실의 증거",
-      "title_ko_source": "기계번역",
-      "month": "09"
-    },
-    {
-      "title": "Toward a Pedagogical Epistemology of Consciousness: A Transdisciplinary and Holistic Curricular Proposal Mediated by the Poetry of Walt Whitman.",
-      "venue": "Revista Epicentro",
-      "year": "2026",
-      "authors": [
-        "Wilmo Ariel Candanedo Guevara"
-      ],
-      "doi": "10.61209/re.v4i2.186",
-      "url": "https://doi.org/10.61209/re.v4i2.186",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "의식에 대한 교육학적 인식론을 향하여: 월트 휘트먼의 시를 매개로 한 학제적이고 전체적인 커리큘럼 제안.",
-      "title_ko_source": "기계번역",
-      "month": "10"
-    },
-    {
-      "title": "The Materiality of Reading Poetry in Byzantium",
-      "venue": "V&R unipress eBooks",
-      "year": "2026",
-      "authors": [
-        "Floris Bernard"
-      ],
-      "doi": "10.14220/9783737020121.107",
-      "url": "https://doi.org/10.14220/9783737020121.107",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "비잔티움에서 시 읽기의 중요성",
-      "title_ko_source": "기계번역",
-      "month": "08"
-    },
-    {
-      "title": "MODERN TECHNOLOGY FOR TEACHING POETRY AND LOGIC IN ELEMENTARY SCHOOL",
-      "venue": "HSR (London)",
-      "year": "2026",
-      "authors": [
-        "Isomiddinova Gulnora Ergashevna",
-        "Worldly Knowledge Publishing Centre"
-      ],
-      "doi": "10.5281/zenodo.21952305",
-      "url": "https://houghtonstreetreview.com/index.php/index/article/view/1592",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "초등학교에서 시와 논리를 가르치는 현대 기술",
-      "title_ko_source": "기계번역"
-    },
-    {
-      "title": "Poetry, Selfhood, and Shared Worlds in Culturally Responsive Practice",
-      "venue": "Routledge eBooks",
-      "year": "2026",
-      "authors": [
-        "Jordan Stempleman",
-        "Marlee S. Bunch"
-      ],
-      "doi": "10.4324/9781003746225-12",
-      "url": "https://doi.org/10.4324/9781003746225-12",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "문화적으로 반응하는 연습에서 시, 자아, 그리고 공유된 세계",
-      "title_ko_source": "기계번역",
-      "month": "10"
-    },
-    {
-      "title": "From Carving Runestones to Digitizing Skaldic Poetry",
-      "venue": "Studies in Germanic linguistics",
-      "year": "2026",
-      "authors": [],
-      "doi": "10.1075/sigl.11",
-      "url": "https://doi.org/10.1075/sigl.11",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "룬스톤 조각부터 스칼다 시 디지털화까지",
-      "title_ko_source": "기계번역",
-      "month": "09"
-    },
-    {
-      "title": "A PHILOSOPHICAL AND HISTORICAL ANALYSIS OF THE CONCEPT OF PATRIOTISM IN CONTEMPORARY UZBEK POETRY",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "year": "2026",
-      "authors": [
-        "Dilbar Aliyeva"
-      ],
-      "doi": "10.5281/zenodo.22250716",
-      "url": "https://doi.org/10.5281/zenodo.22250716",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "우즈베키스탄 현대시의 애국주의 개념에 대한 철학적, 역사적 분석",
-      "title_ko_source": "기계번역"
-    },
-    {
-      "title": "Theorizing blackout poetry as a diffractive reading apparatus in teaching of creative writing",
-      "venue": "New Writing",
-      "year": "2026",
-      "authors": [
-        "Tang Yilin"
-      ],
-      "doi": "10.1080/14790726.2026.2709122",
-      "url": "https://doi.org/10.1080/14790726.2026.2709122",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "정전시를 창의적 글쓰기 교육의 회절적 읽기 장치로 이론화",
-      "title_ko_source": "기계번역",
-      "month": "08"
-    },
-    {
-      "title": "Social Criticism in Pamona Karambangan Poetry: A Sociology of Literature Perspective",
-      "venue": "LEKSEMA Jurnal Bahasa dan Sastra",
-      "year": "2026",
-      "authors": [
-        "Dandi Golontalo",
-        "Ninawati Syahrul",
-        "Atisah Atisah"
-      ],
-      "doi": "10.22515/ljbs.v11i2.14579",
-      "url": "https://doi.org/10.22515/ljbs.v11i2.14579",
-      "query": "poetry pedagogy",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "파모나 카람방안 시의 사회비평: 문학적 관점의 사회학",
-      "title_ko_source": "기계번역",
-      "month": "08"
-    },
-    {
-      "title": "A Socratic Approach to Interpreting Dickinson s Poetry",
-      "venue": "Kalem Uluslararasi Egitim ve Insan Bilimleri Dergisi",
-      "year": "2027",
-      "authors": [
-        "Ufuk Özen Baykent"
-      ],
-      "doi": "10.23863/kalem.2026.356",
-      "url": "https://doi.org/10.23863/kalem.2026.356",
-      "query": "poetry pedagogy",
-      "lang": "",
-      "source": "Crossref",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "디킨슨의 시 해석을 위한 소크라테스적 접근",
-      "title_ko_source": "기계번역",
-      "month": "06"
-    },
-    {
-      "title": "Semantic comprehensibility modulates the time course of prosody-syntax interactions in poetry: An ERP study",
-      "venue": "Journal of Neurolinguistics",
-      "year": "2027",
-      "authors": [
-        "Jing Zhou",
-        "Qingfang Zhang"
-      ],
-      "doi": "10.1016/j.jneuroling.2026.101380",
-      "url": "https://doi.org/10.1016/j.jneuroling.2026.101380",
-      "query": "poetry pedagogy",
-      "lang": "",
-      "source": "Crossref",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "의미 이해성은 시에서 프로소디 구문 상호 작용의 시간 경과를 조절합니다: ERP 연구",
-      "title_ko_source": "기계번역",
-      "month": "02"
-    },
-    {
-      "title": "Intercultural conflict management in higher education: A systematic literature review",
-      "venue": "Multidisciplinary Reviews",
-      "year": "2026",
-      "authors": [
-        "Xiaojin Liu",
-        "Azianura Hani Shaari",
-        "Lay Shi Ng"
-      ],
-      "doi": "10.31893/multirev.2027211",
-      "url": "https://malque.pub/ojs/index.php/mr/article/view/18325",
-      "query": "intercultural literature education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "고등교육에서의 문화간 갈등관리: 체계적인 문헌고찰",
-      "title_ko_source": "기계번역",
-      "month": "10"
-    },
-    {
-      "title": "Teaching Folk Literature in an Intercultural Education Context: A Case Study in Vietnam",
-      "venue": "Journal of Ethnic and Cultural Studies",
-      "year": "2026",
-      "authors": [
-        "Tiên Nguyễn Thị Kiều",
-        "Võ Thị Ngọc Kiều"
-      ],
-      "doi": "10.66815/ejecs/3031",
-      "url": "https://doi.org/10.66815/ejecs/3031",
-      "query": "intercultural literature education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "문화 간 교육 맥락에서 민속 문학 가르치기: 베트남 사례 연구",
-      "title_ko_source": "기계번역",
-      "month": "10"
-    },
-    {
-      "title": "Supplementary Materials for \"Context Of Peacebuilding Education In The Philippines: A Literature Review On Communication Skills, Critical Consciousness, And Intercultural Competencies Of Teachers And Students\"",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "year": "2026",
-      "authors": [
-        "Anderson P. Pico",
-        "Patricia F. Ginaga",
-        "Nicole F. Raynera",
-        "April Joy D. Remerata"
-      ],
-      "doi": "10.5281/zenodo.23445762",
-      "url": "https://doi.org/10.5281/zenodo.23445762",
-      "query": "intercultural literature education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "\"필리핀 평화 구축 교육의 맥락: 교사와 학생의 의사 소통 기술, 비판적 의식 및 문화 간 역량에 관한 문헌 검토\" 에 대한 보충 자료",
-      "title_ko_source": "기계번역"
-    },
-    {
-      "title": "INTERCULTURAL EDUCATION IN PRESCHOOL EDUCATION: A THEORETICAL AND METHODOLOGICAL PERSPECTIVE",
-      "venue": "BULETIN ŞTIINŢIFIC SERIA A Fascicula Pedagogie-Psihologie-Metodică",
-      "year": "2026",
-      "authors": [
-        "Alina-Laura Nechita"
-      ],
-      "doi": "10.37193/bs-ppm.26.09",
-      "url": "https://doi.org/10.37193/bs-ppm.26.09",
-      "query": "intercultural literature education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "유치원 교육에서의 문화간 교육: 이론적, 방법론적 관점",
-      "title_ko_source": "기계번역",
-      "month": "09"
-    },
-    {
-      "title": "The Relevance of the Culturalist Paradigm in Education: From Cultural Transmission to Intercultural Education",
-      "venue": "Logos Universality Mentality Education Novelty SOCIAL SCIENCES",
-      "year": "2026",
-      "authors": [
-        "Rariţa Mihail",
-        "Carmen Alexandrache"
-      ],
-      "doi": "10.66388/lumenss/15.1/04",
-      "url": "https://doi.org/10.66388/lumenss/15.1/04",
-      "query": "intercultural literature education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "교육에서 문화주의 패러다임의 관련성: 문화 전달에서 문화 간 교육으로",
-      "title_ko_source": "기계번역",
-      "month": "10"
-    },
-    {
-      "title": "Intercultural teacher education in/about the Global South(s)",
-      "venue": "Routledge eBooks",
-      "year": "2026",
-      "authors": [
-        "Hamza R’boul",
-        "El Mehdi Bellaarabi"
-      ],
-      "doi": "10.4324/9781003635956-17",
-      "url": "https://doi.org/10.4324/9781003635956-17",
-      "query": "intercultural literature education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "글로벌 남부 (들) 의/에 관한 이문화 교사 교육",
-      "title_ko_source": "기계번역",
-      "month": "08"
-    },
-    {
-      "title": "Navigating Knowledge Systems in Intercultural Science Education",
-      "venue": "Science & Education",
-      "year": "2026",
-      "authors": [
-        "Danny José Lorduy",
-        "Elvira Patrícia Flórez Nisperuza",
-        "Agustín Adúriz–Bravo"
-      ],
-      "doi": "10.1007/s11191-026-00786-w",
-      "url": "https://doi.org/10.1007/s11191-026-00786-w",
-      "query": "intercultural literature education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "다문화 과학 교육에서의 지식 시스템 탐색",
-      "title_ko_source": "기계번역",
-      "month": "10"
-    },
-    {
-      "title": "Developing Intercultural Awareness Through Foreign Language Education: Problems and Prospects",
-      "venue": "",
-      "year": "2026",
-      "authors": [
-        "Mahıra Hajıyeva"
-      ],
-      "doi": "10.67895/r867sp23",
-      "url": "https://doi.org/10.67895/r867sp23",
-      "query": "intercultural literature education",
-      "lang": "en",
-      "source": "OpenAlex",
-      "added": "2026-11-03",
-      "group": "영문",
-      "title_ko": "외국어 교육을 통한 문화 간 인식 개발: 문제점 및 전망",
-      "title_ko_source": "기계번역",
-      "month": "08"
     }
   ]
 }
